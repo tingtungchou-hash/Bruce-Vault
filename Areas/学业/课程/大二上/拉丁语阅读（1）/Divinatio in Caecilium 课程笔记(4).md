@@ -14,7 +14,9 @@ tags:
 ---
 # Divinatio in Caecilium 课程笔记(4)
 
-阅读了Watson 2025中提及的文章，Stephen Usher “Occultatio in Cicero's Speeches”（AJP1865.4 vol. 86.2）。这篇文章中Usher主要聚焦于Rhetorica ad Herennium中提及的四种使用praeteritio的目的中的后两种（planum non potest fieri和facile potest reprehend），探讨西塞罗使用praeteritio的原因。术语方面的问题，Usher使用了Occultatio和Reticentia两种。在Usher的区分中，Occultatio被与“真正的省略”（genuine omission）对立起来，用以指代虚假的省略，二者的不同在于前者涉及了证据，而Reticentia即真正的省略则没有提起证据的意图。
+## Usher 1965 中的术语问题
+
+阅读了Watson 2025中提及的文章，Stephen Usher “Occultatio in Cicero's Speeches”（AJP1965.4 vol. 86.2）。这篇文章中Usher主要聚焦于Rhetorica ad Herennium中提及的四种使用praeteritio的目的中的后两种（planum non potest fieri和facile potest reprehend），探讨西塞罗使用praeteritio的原因。术语方面的问题，Usher使用了Occultatio和Reticentia两种。在Usher的区分中，Occultatio被与“真正的省略”（genuine omission）对立起来，用以指代虚假的省略，二者的不同在于前者涉及了证据，而Reticentia即真正的省略则没有提起证据的意图。
 
 至于为什么选择Reticentia用以代指“真正的省略”，作者的理由是“The best word for our purpose. Used by Cicero himself (De Or., III, 53, 205; Orator, 40, 138), it avoids the dramatic abruptness of praecisio (Ad Her., IV, 30) which is true aposiopesis.” 
 
@@ -28,5 +30,11 @@ De Oratore 3.53中的表述如下，同样是以罗列的方式而未提及retic
 > tum duo illa, quae maxime movent, similitudo et exemplum; digestio, interpellatio, contentio, ***reticentia***, commendatio; vox quaedam libera atque etiam effrenatio augendi causa; iracundia, obiurgatio, promissio, deprecatio, obsecratio, declinatio brevis a proposito, non ut superior illa digressio, purgatio, conciliatio, laesio, optatio atque exsecratio. His fere luminibus inlustrant orationem sententiae.
 > 然后是那两种最能打动人的手法——类比和例证；条分缕析、插话、对比、隐而不说、称许；某种自由甚至放纵的语调，用以增强效果；愤怒、斥责、承诺、恳求、哀求、短暂偏离主题——但不像前面那种离题——辩解、博取好感、冒犯/伤害、祈愿和诅咒。思想/句子差不多就是用这些“亮点”来照亮演说的。
 
-与之类似的，西塞罗作品中其它几次对reticentia/reticere的提及，同样是罗列式的而没有给出界说。事实上，西塞罗如何理解和使用reticentia/reticere，也是十分不同的，以上两例中的reticentia/reticere似乎是一种可以被言说的、表现为对语言进行特定编排以达成修辞效果的行为。而Off. 1.146中的“ex locutione, ex ***reticentia***, ex contentione vocis”则将其与眼神和语调并列，似乎是一中不借助于语言的排布而是借助于肢体语言的做法；将这一种reticentia放到前文所述的两种语境中无疑是很奇怪的：如果我们在与locutio和contentio vocis平行的意义上理解reticentia，什么叫做“ut aliquid reticere se dicat”呢？演说家宣称自己不通过某种肢体语言对某些事达成某些效果吗？诚然这并非不可能（例如西塞罗对于Hortensius将如何用）
+与之类似的，西塞罗作品中其它几次对reticentia/reticere的提及，同样是罗列式的而没有给出界说。事实上，西塞罗如何理解和使用reticentia/reticere，也是十分不同的，以上两例中的reticentia/reticere似乎是一种可以被言说的、表现为对语言进行特定编排以达成修辞效果的行为。而Off. 1.146中的“***ex locutione, ex reticentia, ex contentione vocis***”则将其与眼神和语调并列，似乎是一中不借助于语言的排布而是借助于肢体语言的做法；将这一种reticentia放到前文所述的两种语境中无疑是很奇怪的：如果我们在与locutio和contentio vocis平行的意义上理解reticentia，什么叫做“ut aliquid reticere se dicat”呢？演说家宣称自己不通过某种肢体语言对某些事达成某些效果吗？这似乎是很奇怪的演说家对自己的肢体语言和拿腔捏调进行自我指涉的解释，这样不会不引发听众对于演说家的肢体语言背后的说服意图的注意，而这种注意恰恰会引发对于说服的怀疑——简单来说，要想象西塞罗对观众们说“我通过实在的停顿（拿腔捏调）引起了对某些事情的注意或揣想（aliquid reticere se）”远不如简单的将其解作西塞罗声称“自己略过了某些东西（aliquid reticere se）”合乎情理。此外，另外三处对于reticentia的提及，两处是法律语境下的（Off. 3.65 poena reticentiae, 3.67 huius modi reticentiae iure civili conprehendi non possunt），和修辞方法无关，一处则是与oblivio对举，指一般意义上的遗忘和埋没（Phil. 14.33）。西塞罗对于reticere/reticentia的用法，至少有通过语言内容编排实现的修辞、通过语言形式编排实现的修辞、法律意义上的罪名等几种，其意涵是十分丰富的，大概不足以为这种术语选择提供帮助。
 
+而Usher接着解释道使用这一术语是为了避免praesicio/ἀποσιώπησις这一修辞带来的“戏剧性的突兀”。在伪西塞罗/Corfinius的Rhetorica ad Herennium 4.30中的确提到了praesicio这一修辞:
+
+> Praecisio est, cum dictis quibus reliqum, quod coeptum est dici, relinquitur incoatum, sic: «Mihi tecum par certatio non est, ideo quod populus Romanus me - nolo dicere, ne cui forte adrogans uidear: te autem saepe ignominia dignum putauit.» Item: «Tu istuc audes dicere, qui nuper alienae domi - non ausim dicere, ne, cum te digna dicerem, me indignum quippiam dixisse uidear.»
+> Praecisio 是这样一种手法：话说了一半，把已经开始说、但尚未说完的其余部分留下不说，例如：“我和你没有对等的较量，因为罗马人民对我——我不愿说，免得我显得对谁傲慢——而对你，却常常认为你该受耻辱。”又如：“你竟敢说这话？你不久前在别人家里——我不敢说，免得当我说出与你相称的话时，显得我自己说了什么不相称的话。”在这里，沉默的暗示比明明白白的解释更为尖刻。
+
+可见此处被称为praecisio的这种修辞更接近实质上的时值停顿，也就是昆体良Inst. 9.2.54中提到的ἀποσιώπησις；在昆体良的文章中他直接将ἀποσιώπησις等同于reticentia，但正如上文中所说的西塞罗使用reticentia概念时的灵活性所展示的，西塞罗的reticentia有多种丰富的面向，Off. 1.146的或许更近似于praecisio/ἀποσιώπησις，符合昆体良的说法；另外也有的确可能更近于Usher的说法，但是由于在这种情况下我们只能借助与之并列的词的语义范围类推它可能代指的修辞手法，我们并不能准确地直到它和praeteritio或occultatio之间的关系，更不能直接认为它即是“genuine ommission”。
