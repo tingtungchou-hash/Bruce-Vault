@@ -4,8 +4,8 @@
   "title": "Create Claude skill for exercise corrections",
   "titleGenerationStatus": "success",
   "createdAt": 1795931893554,
-  "updatedAt": 1795934233106,
-  "lastResponseAt": 1795934233106,
+  "updatedAt": 1795945244105,
+  "lastResponseAt": 1795945244105,
   "sessionId": "e073c0a8-0885-4206-a4d8-8883ab064f50",
   "selectedModel": "haiku",
   "providerState": {
@@ -14,12 +14,12 @@
   "currentNote": "Areas/语言/古希腊语/笔记/Introduction to Attic Greek/Mastronarde Greek - Unit 17 练习.md",
   "usage": {
     "model": "haiku",
-    "inputTokens": 253,
+    "inputTokens": 329,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 144896,
+    "cacheReadInputTokens": 145920,
     "contextWindow": 200000,
     "contextWindowIsAuthoritative": true,
-    "contextTokens": 145149,
+    "contextTokens": 146249,
     "percentage": 73
   }
 }

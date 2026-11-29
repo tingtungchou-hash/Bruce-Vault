@@ -67,6 +67,13 @@ de numpt. 5.523记载：
 > παραλειψις est praeteritio, cum \<quasi> praetermittentes quaedam nihilominus die\<c>imus
 > παραλειψις就是 praeteritio：当我们仿佛略过某些事情时，却仍然把它们说了出来
 
-而通过对于Martius Capella的查找，发现了另一位更早使用praeteritio一语的拉丁修辞学家Aquila Romanus，他留下的
+而通过对于Martius Capella的查找，发现了另一位更早使用praeteritio一语的拉丁修辞学家，活跃在三世纪下半叶的Aquila Romanus，他留下了一部*de Figuris*，其中记载：
+
+> Παραλειψις, praeteritio. Frequens est huius figurae usus, ubi quasi praetermittentes quaedam nihilo minus dicimus, sicut pro Milone tota illa quaestio inducta est, qua docet e re publica ⟨fuisse⟩ occidi Clodium: 'Quod si non possem, inquit, diluere crimen, ut dilui, tamen gloriose haec praedicare Miloni liceret'. Item de domo sua contra Clodium: 'Uidesne ⟨me⟩ non radicitus euellere totum tribunatum tuum?' et cetera [inquit] . Quae praetermittere se ait, nihilo minus dicit. Utemur autem hoc adiumento in his, quae infirma uel inuidiosa nobis futura sunt, si directo dicantur. 
+> Παραλειψις，即 praeteritio。这种修辞格的用法很常见：当我们仿佛略过某些事情时，却仍然把它们说了出来。正如在《为米洛辩护》中引入了整个那一问题，他在其中表明杀死克洛狄乌斯是对国家有利的：“因为如果我不能像我已经洗清的那样洗清罪名，”他说，“那么米洛至少也可以光荣地宣扬这些事。”同样，在《论自己的住宅》中反驳克洛狄乌斯时，他说：“你难道看不出，我并没有把你的整个保民官职位连根拔起吗？”他声称要略过的那些事，却仍然说了出来。然而，我们将使用这一辅助手段来处理那些如果直接说出来就会对我们不利或招致憎恨的事情。
+
+而Aquila Romanus的来源，根据四世纪的修辞学家Julius Rufinianus（preaf.），主要是二世纪的希腊语修辞学家Alexandrus Numenius，。
+
+> Παράλειψις δέ ἐστιν, ὅταν δοκοῦντές τι παραλιπεῖν μηδὲν ἧττον λέγωμεν αὐτό, ὡς Δημοσθένης, ἀλλὰ τί ἐχρῆν με ποιεῖ ν , ἤδη γὰρ σὲ ἐρωτ ῶ , πάντα ταῦτα ἀφεί ς , Ἀμφίπολι ν , Πύδνα ν , Ποτίδαια ν , οὐδενὸς τούτων μέμνημα ι , Σέρριον δὲ καὶ Δορίσκον καὶ τὴν Πεπαρήθου πόρθησιν οὐ δ ’ εἰ γέγονεν οἶδ α , καὶ πάλιν, ὅσα μὲν οὖν τοὺς χορευτὰς ἐναντιούμενος ἡμῖν ἀφεθῆναι τῆς στρατείας ἠνώχλησ ε , καὶ προβαλλόμενος καὶ χειροτονῶν αὑτὸν εἰς Διονύσια ἐπιμελητή ν , ἐάσ ω , καὶ πάλιν, τὴν μὲν ἀσέλγειαν καὶ τὴν ὕβριν Μειδίου καὶ τὰ λοιπὰ ἄπειρα ὄντα κακὰ ἐάσ ω . καὶ οὔτε τόδε λέγω οὔτε τόδ ε , οὐ δ ’ ὡς ἠδίκησεν τὴν πόλιν οὗτο ς . καὶ πάλιν, οὔτε γὰρ τοὺς Ἑρμᾶ ς , οὓς ἐλωβήσατ ο , λέξ ω , οὔ θ ’ ὡς ηὐτομόλησεν εἰς Σικελία ν , ἀλλ’ ἔστω τούτων ἀμνηστεία μυρίων ὄντω ν . κʹ.
 
 ## 
