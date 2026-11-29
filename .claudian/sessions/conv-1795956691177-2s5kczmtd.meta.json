@@ -1,0 +1,25 @@
+{
+  "id": "conv-1795956691177-2s5kczmtd",
+  "providerId": "claude",
+  "title": "Organize highlighted vocabulary notes",
+  "titleGenerationStatus": "success",
+  "createdAt": 1795956691177,
+  "updatedAt": 1795956832466,
+  "lastResponseAt": 1795956832466,
+  "sessionId": "be5f295b-ec77-4447-9168-4aacfdb26e67",
+  "selectedModel": "haiku",
+  "providerState": {
+    "providerSessionId": "be5f295b-ec77-4447-9168-4aacfdb26e67"
+  },
+  "currentNote": "Areas/学业/课程/大二上/拉丁语阅读（1）/Div. in Caec. 53.md",
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 1708,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 55168,
+    "contextWindow": 200000,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 56876,
+    "percentage": 28
+  }
+}
