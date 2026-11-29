@@ -51,8 +51,15 @@ reticentia = "genuine omission"
 
 ```
 reticentia = aposiopesis (ἀποσιώπησις) = obticentia/interruptio (Quint. Inst. 9.2.54) => not necessarily omission
-≠ praecisio (Ibid. 9.2.57, cf. ad Her. 4.30) => not necessarily omission
+≠ praecisio / praecisa oratio (Ibid. 9.2.57, cf. ad Her. 4.30) => not necessarily omission
 ```
 
-至于occultatio和praeteritio，Usher并未解释二者的区别而只是选择了前者，可能是Ad Her. 4.27.37的影响。由此可见，Watson选择occultatio作为§28~29的评注中使用的术语或许是跟随了Usher的定例，但对于occultatio和praeteritio的区别，则是Watson自己的看法。
+至于occultatio和praeteritio，Usher并未解释二者的区别而只是选择了前者，可能是Ad Her. 4.27.37的影响，而对于后者，则完全没有提及。通过对Perseus Library的全库检索，也没有发现praeteritio作为一个术语名词的出现。由此可见，Watson选择occultatio作为§28~29的评注中使用的术语或许是跟随了Usher的定例，但对于occultatio和praeteritio的区别，则与Usher没有关系。
 
+11.24 
+
+## Praeteritio何来？
+
+由此产生了一个问题：不像occultatio那样有Ad Her.作为原典来源，praeteritio这个用法是如何产生的？
+
+## 
