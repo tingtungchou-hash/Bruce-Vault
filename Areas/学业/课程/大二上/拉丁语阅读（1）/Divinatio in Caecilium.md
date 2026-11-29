@@ -288,11 +288,14 @@ ex quibus alienissimis hominibus ita paratus venis ut tibi hospes aliquis sit re
 译：从这些与你毫不相干的人当中，你竟准备得如此周全，以至于还得接纳一个外人来充数。对于他们，我不会给予如此大的敬意，竟要在某个专门的地方、或逐一地去回应他们所说的每一句话；我要简短地一并答复他们全体——既然我提到他们并非有意，而是偶然，我就仿佛路过一般，向众人作个交代。
 
 # XVI
-tantane vobis inopia videor esse amicorum ut mihi non ex his quos mecum adduxerim, sed de populo subscriptor addatur? vobis autem tanta inopia reorum est ut mihi causam praeripere conemini potius quam aliquos ad columnam Maeniam vestri ordinis reos reperiatis? 'custodem', inquit, 'Tullio me adponite'.
+tantane vobis inopia videor esse amicorum ut mihi non ex his quos mecum adduxerim, sed de populo subscriptor addatur? vobis autem tanta inopia reorum est ut mihi causam praeripere conemini potius quam aliquos ad columnam Maeniam vestri ordinis reos reperiatis? 'custodem', inquit, 'Tullio me adponite'. 
+
+难道在你们看来，我竟如此缺少朋友，以致要给我添一个不是从我带来的人当中、而是从平民百姓中找来的副控告人吗？而你们就如此缺少被告，以致宁可来抢夺我这桩案子，也不愿到迈尼乌斯柱旁去找几个你们那个等级的人来当被告吗？“派我去给图利乌斯当看守吧。”
+
 ## \[51]
 quid? mihi quam multis custodibus opus erit, si te semel ad meas capsas admisero? qui non solum ne quid enunties, sed etiam ne quid auferas custodiendus sis. sed de isto custode toto sic vobis brevissime respondebo, non esse hos talis viros commissuros ut ad causam tantam a me susceptam, mihi creditam, quisquam subscriptor me invito adspirare possit; etenim fides mea custodem repudiat, diligentia speculatorem reformidat. verum ut ad te, Caecili, redeam, quam multa te deficiant vides: quam multa sint in te quae reus nocens in accusatore suo cupiat esse, profecto iam intellegis. ^51
 
-译：难道在你们看来，我竟如此缺少朋友，以致要给我添一个不是从我带来的人当中、而是从平民百姓中找来的副控告人吗？而你们就如此缺少被告，以致宁可来抢夺我这桩案子，也不愿到迈尼乌斯柱旁去找几个你们那个等级的人来当被告吗？“派我去给图利乌斯当看守吧。”怎么？我一旦让你靠近我的文件箱，我将会需要多少看守啊？因为不仅要防你泄露什么，还要防你拿走什么，你必须被看管起来。不过，关于这整个看守的问题，我就这样极简短地回答你们：这些如此品格的人不会做出这种事，竟让任何一个副控告人在我不同意的情况下，来染指这桩由我承担、并托付给我的如此重大的案子；因为我的诚信容不得看守，我的勤勉也畏惧窥探者。不过，回到你身上，凯基利乌斯，你看到你自己有多少欠缺；你身上又有多少东西，正是一个有罪的被告希望在他的控告人身上看到的，你现在想必已经明白了。
+译：怎么？我一旦让你靠近我的文件箱，我将会需要多少看守啊？因为不仅要防你泄露什么，还要防你拿走什么，你必须被看管起来。不过，关于这整个看守的问题，我就这样极简短地回答你们：这些如此品格的人不会做出这种事，竟让任何一个副控告人在我不同意的情况下，来染指这桩由我承担、并托付给我的如此重大的案子；因为我的诚信容不得看守，我的勤勉也畏惧窥探者。不过，回到你身上，凯基利乌斯，你看到你自己有多少欠缺；你身上又有多少东西，正是一个有罪的被告希望在他的控告人身上看到的，你现在想必已经明白了。
 
 ## \[52]
 quid ad haec dici potest? non enim quaero quid tu dicturus sis; video mihi non te, sed hunc librum esse responsurum, quem monitor tuus hic tenet; qui si te recte monere volet, suadebit tibi ut hinc discedas neque mihi verbum ullum respondeas. quid enim dices? an id quod dictitas, iniuriam tibi fecisse Verrem? arbitror; neque enim esset veri simile, cum omnibus Siculis faceret iniurias, te illi unum eximium cui consuleret fuisse. ^52

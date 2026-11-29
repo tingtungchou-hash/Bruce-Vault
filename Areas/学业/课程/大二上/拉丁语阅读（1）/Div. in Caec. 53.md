@@ -13,10 +13,13 @@ tags:
 ---
 
 # Original Text
+sed ceteri Siculi ultorem suarum iniuriarum invenerunt; tu dum tuas iniurias per te, id quod non potes, persequi conaris, id agis ut ceterorum quoque iniuriae sint impunitae atque inultae; et hoc te praeterit, non id solum spectari solere, qui debeat, sed etiam illud, qui possit ulcisci; in quo utrumque sit, eum superiorem esse, in quo alterutrum, in eo non quid is velit, sed quid facere possit, quaeri solere. 
 
 # Text Analysis
+sed ceteri Siculi ultorem suarum iniuriarum invenerunt; tu dum tuas iniurias per te, id quod non potes, persequi conaris, id agis ut ceterorum quoque iniuriae sint impunitae atque inultae; et hoc te praeterit, non id solum spectari solere, qui debeat, sed etiam illud, qui possit ulcisci; in quo utrumque sit, eum superiorem esse, in quo alterutrum, in eo non quid is velit, sed quid facere possit, quaeri solere. 
 
 # Translation
+but other Sicilians had found the revenger of their own injuries; you then instead trived to chase your two injuries for yourself you do what you're not able to do, you do it and as a result  
 
 # Vocabulary
 
