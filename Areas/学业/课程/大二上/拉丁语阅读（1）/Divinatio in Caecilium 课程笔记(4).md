@@ -18,7 +18,7 @@ tags:
 
 阅读了Watson 2025中提及的文章，Stephen Usher “Occultatio in Cicero's Speeches”（AJP1965.4 vol. 86.2）。这篇文章中Usher主要聚焦于Rhetorica ad Herennium中提及的四种使用praeteritio的目的中的后两种（planum non potest fieri和facile potest reprehend），探讨西塞罗使用praeteritio的原因。术语方面的问题，Usher使用了Occultatio和Reticentia两种。在Usher的区分中，Occultatio被与“真正的省略”（genuine omission）对立起来，用以指代虚假的省略，二者的不同在于前者涉及了证据，而Reticentia即真正的省略则没有提起证据的意图。
 
-至于为什么选择Reticentia用以代指“真正的省略”，作者的理由是“The best word for our purpose. Used by Cicero himself (De Or., III, 53, 205; Orator, 40, 138), it avoids the dramatic abruptness of praecisio (Ad Her., IV, 30) which is true aposiopesis.” 
+至于为什么选择Reticentia用以代指“真正的省略”，作者的理由是“==The best word for our purpose. Used by Cicero himself (De Or., III, 53, 205; Orator, 40, 138), it avoids the dramatic abruptness of praecisio (Ad Her., IV, 30) which is true aposiopesis.==” 
 
 但事实上西塞罗自己的使用似乎并不能为这一选择正名。Orator 40中的表述如下，其中并未具体说明reticere究竟是何种行为：
 
@@ -37,5 +37,22 @@ De Oratore 3.53中的表述如下，同样是以罗列的方式而未提及retic
 > Praecisio est, cum dictis quibus reliqum, quod coeptum est dici, relinquitur incoatum, sic: «Mihi tecum par certatio non est, ideo quod populus Romanus me - nolo dicere, ne cui forte adrogans uidear: te autem saepe ignominia dignum putauit.» Item: «Tu istuc audes dicere, qui nuper alienae domi - non ausim dicere, ne, cum te digna dicerem, me indignum quippiam dixisse uidear.»
 > Praecisio 是这样一种手法：话说了一半，把已经开始说、但尚未说完的其余部分留下不说，例如：“我和你没有对等的较量，因为罗马人民对我——我不愿说，免得我显得对谁傲慢——而对你，却常常认为你该受耻辱。”又如：“你竟敢说这话？你不久前在别人家里——我不敢说，免得当我说出与你相称的话时，显得我自己说了什么不相称的话。”在这里，沉默的暗示比明明白白的解释更为尖刻。
 
-可见此处被称为praecisio的这种修辞更接近实质上的时值停顿，也就是昆体良Inst. 9.2.54中提到的ἀποσιώπησις；在昆体良的文章中他直接将ἀποσιώπησις等同于reticentia，但正如上文中所说的西塞罗使用reticentia概念时的灵活性所展示的，西塞罗的reticentia有多种丰富的面向，Off. 1.146的或许更近似于praecisio/ἀποσιώπησις，符合昆体良的说法；另外也有的确可能更近于Usher的说法，但是由于在这种情况下我们只能借助与之并列的词的语义范围类推它可能代指的修辞手法，我们并不能准确地直到它和praeteritio或occultatio之间的关系，更不能直接认为它即是“genuine ommission”。
+可见此处被称为praecisio的这种修辞更接近实质上的时值停顿，也就是昆体良Inst. 9.2.54中提到的ἀποσιώπησις；在昆体良的文章中他直接将ἀποσιώπησις等同于reticentia，但正如上文中所说的西塞罗使用reticentia概念时的灵活性所展示的，西塞罗的reticentia有多种丰富的面向，Off. 1.146的或许更近似于praecisio/ἀποσιώπησις，符合昆体良的说法；另外也有的确可能更近于Usher的说法，但是由于在这种情况下我认为我们只能借助与之并列的词的语义范围类推它可能代指的修辞手法，我们并不能准确地知道它即是“genuine ommission”。
+
+总结而言，Usher大略如此认为：
+
+```
+reticentia = "genuine omission"
+≠ occultatio = "false omission"
+≠ praecisio = aposiopesis (ἀποσιώπησις) 
+```
+
+而昆体良的看法是：
+
+```
+reticentia = aposiopesis (ἀποσιώπησις) = obticentia/interruptio (Quint. Inst. 9.2.54) => not necessarily omission
+≠ praecisio (Ibid. 9.2.57, cf. ad Her. 4.30) => not necessarily omission
+```
+
+至于occultatio和praeteritio，Usher并未解释二者的区别而只是选择了前者，可能是Ad Her. 4.27.37的影响。由此可见，Watson选择occultatio作为§28~29的评注中使用的术语或许是跟随了Usher的定例，但对于occultatio和praeteritio的区别，则是Watson自己的看法。
 

@@ -30,7 +30,7 @@ tags:
 
 Watson（2025:230）据Usher（1956:176）认为此处是occultatio并提到了它与praeteritio、reticentia相似（也就隐含着：Watson认为它们不是严格意义上的一回事）：occultatio的意图在于通过做出自己的论证不必要或无关紧要的姿态，避免陪审员的细加审查，但同时使得这些证据被陪审团记在心中、对演说者有利，praeteritio则是是意在强调强调被略去的东西，而reticentia是事实上的停顿以留下“本可以说更多”的印象（见第一次笔记的术语区别），这样的occultatio-praeteritio-reticentia三分法是古代修辞学已有的分别还是现代学术语言的回溯性构建，尚不确定。Reticentia固然可以和前两者分开，但occultatio和praeteritio是否有实质性差别，还需要看Usher的原文如何考察，以及古代文献中是否使用了praeteritio这一术语来指代不同于Occultatio的修辞方式。
 
-此外，Watson关于此处是occultatio的解读并不能让我满意：Watson认为西塞罗列出的证据的确是
+此外，Watson关于此处是occultatio的解读并不能让我满意
 
 11.3
 
