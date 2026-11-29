@@ -4,8 +4,8 @@
   "title": "Review Greek indefinite pronoun exercises",
   "titleGenerationStatus": "success",
   "createdAt": 1795844708884,
-  "updatedAt": 1795853032287,
-  "lastResponseAt": 1795853032287,
+  "updatedAt": 1795931573810,
+  "lastResponseAt": 1795931573810,
   "sessionId": "dcf1be36-bd25-4e5a-9416-8096fca94d43",
   "selectedModel": "haiku",
   "providerState": {
@@ -14,12 +14,12 @@
   "currentNote": "Areas/语言/古希腊语/笔记/Introduction to Attic Greek/Mastronarde Greek - Unit 17 练习.md",
   "usage": {
     "model": "haiku",
-    "inputTokens": 297,
+    "inputTokens": 1379,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 62848,
+    "cacheReadInputTokens": 84736,
     "contextWindow": 200000,
     "contextWindowIsAuthoritative": true,
-    "contextTokens": 63145,
-    "percentage": 32
+    "contextTokens": 86115,
+    "percentage": 43
   }
 }

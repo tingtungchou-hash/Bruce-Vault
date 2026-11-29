@@ -45,27 +45,35 @@ tags: [language/greek]
 ### II. Reading.
 
 1. ὁ τῶν Ἑλλήνων στρατηγὸς ἐν ἐκείνῃ τῇ χώρᾳ δέκα ἡμέρας μένει καὶ χρήματα λαμβάνει παρὰ τῶν βαρβάρων οἳ ἐπὶ τῇ θαλάττῃ οἰκοῦσιν. ἐφοβοῦντο δ’ οἱ γέροντες καὶ αἱ μητέρες ὑπὲρ τῶν παίδων, ἀλλ’ ὁπλῖταί τινες ἀγαθοὶ τοὺς ναύτας κακόν τι ποιεῖν ἐκείνους ἐκώλυον. 
-	1. the general of the Greeks stays in that land for ten days and takes thing from the barbarians who lives next to the sea. terrified were the old men and the mothers (for their children), but some brave hoplites prevented those sailors to do any bad.  
+	1. the general of the Greeks stays in that land for ten days and takes ~~thing~~ ***money*** from the barbarians who ~~lives~~ ***live*** next to the sea. terrified were the old men and the mothers (for their children), but some brave hoplites prevented ~~those~~ ***the*** sailors ~~to do any bad~~ ***from doing any harm***.  
 2. μετὰ ταῦτα ἡ στρατιὰ ἐλαύνει ἑπτὰ στάδια καὶ ἀφικνεῖται εἰς ποταμὸν Χάλον ὄνομα καὶ εἰς γέφυράν τιν’ ἀρχαίαν ἣν ἐφύλαττε πλῆθος ἀνδρῶν ἰσχυρῶν. 
-	1. after these the army marched seven stadia and arrives the river named Xalos and some old bridge which a multitude of strong people guards
+	1. after these the army ~~marched~~ ***marches*** seven stadia and ~~arrives the river~~ ***arrives at a river*** named ~~Xalos~~ ***Chalos*** and some old bridge which a multitude of strong ~~people~~ ***men*** ~~guards~~ ***were guarding***
 3. κατηγόρει μὲν ὁ διδάσκαλος, ἔφευγε δ’ ὁ κλώψ, ἐδίκαζον δ’ οἱ πλούσιοι. 
-	1. the teacher spoke accused, but the thief fled, and the rich judged
+	1. the teacher ~~spoke accused~~ ***was prosecuting***, but the thief ~~fled~~ ***was the defendant***, and ~~the rich~~ ***the rich men*** ~~judged~~ ***were serving as jurors***
 4. τὸ μὲν πρότερον βούλευμα οὕτως γίγνεται, τὸ δ’ ὕστερον ὧδε· τὸ πλῆθος τῷ Δημοσθένει ἐπείθετο. 
-	1. the former plan was formed in this way, while the latter that way. the masses listened to Demosthenes
+	1. the former plan ~~was formed~~ ***comes about*** in this way, while the latter ~~that way~~ ***in the following way***. the masses ~~listened to~~ ***obeyed*** Demosthenes
 5. ἐζήτουν οἱ γέροντες τὰ ἀρχαῖα γράμματα, ἀλλὰ μακρὸν χρόνον ὑπὸ παιδίων τινῶν ἐκρύπτετο. 
-	1. the old men sought the old letter, but it was hidden by some children for a long time 
+	1. the old men sought ~~the old letter~~ ***the ancient writings***, but ~~it was hidden~~ ***they were being concealed*** by some children for a long time 
 6. οὗτοι μὲν τὸν ἄνδρα ἐν τῇ ἀγορᾶ εὑρίσκουσιν καὶ αὐτίκα ἀπάγειν ἐπεθύμουν, Ἰσαῖος δέ καὶ ἄλλοι τινὲς αὐτὸν φυλάττουσι καὶ εἰς τὸν δῆμον παρέχειν ἐβούλοντο. 
-	1. these men found this man in the agora and then wanted to arrest him, while Isaeus and others some guard this man from them and wanted to supply the people. 
+	1. these men found this man in the agora and ~~then~~ ***immediately*** wanted to arrest him, while Isaeus and ~~others some~~ ***some others*** ~~guard this man from them~~ ***guard him*** and wanted ~~to supply the people~~ ***to provide him to the Assembly***. 
 7. οἱ μὲν κλῶπες τὰ χρήματα ἐκ τοῦ στρατοπέδου ῥᾳδίως ἔφερον, οἱ δὲ φύλακες οὐκ ᾐσθάνοντο· τὰ γὰρ ὄμματα [“eyes”] πρὸς τοὺς πολεμίους ἔτρεπον, οἳ ἑπτὰ στάδια ἀπεῖχον καὶ ἰσχυραῖς φωναῖς παρεκελεύοντο. 
-	1. 
-8. τοῖς τοῦ δαίμονος βουλεύμασιν οἱ λέοντες ὀλίγους [“few”] παῖδας ἔχουσιν. ἐβούλετο γὰρ τοὺς ἄλλους θῆρας εὖ πράττειν καὶ μὴ ἀεὶ κακὰ πάσχειν ὑπὸ τῶν λεόντων.
-9. ἀνὴρ καὶ οὐκ ἀνὴρ λίθῳ καὶ οὐ λίθῳ βάλλει καὶ οὐ βάλλει ὄρνιν καὶ οὐκ ὄρνιν. (Simplified form of a riddle referred to by Plato in Republic 479c.)
+	1. the ~~thiefs~~ ***thieves*** carried ~~things~~ ***property*** from the ~~military tent~~ ***camp*** easily, while the guards did not notice ~~them~~ ***it***, because they turned eyes to the enemies who were seven stadia away and were ~~encouraging~~ ***exhorting each other*** with strong voices. 
+8. τοῖς τοῦ δαίμονος βουλεύμασιν οἱ λέοντες ὀλίγους [“few”] παῖδας ἔχουσιν. ἐβούλετο γὰρ τοὺς ἄλλους θῆρας εὖ πράττειν καὶ μὴ ἀεὶ κακὰ πάσχειν ὑπὸ τῶν λεόντων. 
+	1. due to plans of the deity the lions have few ~~kids~~ ***children***, because he wanted other beasts to fare well and not always ~~feal pain~~ ***suffer evils*** (inflicted) by the lions. 
+9. ἀνὴρ καὶ οὐκ ἀνὴρ λίθῳ καὶ οὐ λίθῳ βάλλει καὶ οὐ βάλλει ὄρνιν καὶ οὐκ ὄρνιν. (Simplified form of a riddle referred to by Plato in Republic 479c.) 
+	1. man and not man, with stone and without stone, ~~strikes and doesn't strike~~ ***throws and does not hit***, bird and not bird. 
 
 ### III. Render into Greek.
 
 1. Who must excel in this wisdom? A teacher.
+	1. τίνα χρὴ σοφεῖν τὴν σοφία; ὁ διδάσκαλος. 
 2. At that time you (pl.) were making those dreadful accusations against the guide.
+	1. τῷ χρόνῳ τῷδε τὰ δεῖνα ἐκεῖνα πρὸς τὸν ἡγεμόνα πατηγορεῖτε. 
 3. Somebody was guiding the soldiers away from the enemy’s camp along a narrow road.
-4. He wanted to conceal his feet somehow, but his (tutelary) divinity always used to prevent (it).
-5. They are asking the beast [i.e., Chiron, the only just and wise centaur] for water, for he is in a certain way friendly to human beings.
+	1. τοὺς στρατιώτας ἀπὸ τοῦ τῶν πολεμίων στρατόπεδου ἡγοῦτο τις παρὰ τῇ στενῇ ὁδῷ. 
+4. He wanted to conceal his feet somehow, but his (tutelary) divinity always used to prevent (it). 
+	1. τοὺς ποδὰς κρύπτειν ἐβούλοντό πως, ἀλλ' ὁ μαιμὼν ἀεὶ τὸ ἐκωλύε.  
+5. They are asking the beast [i.e., Chiron, the only just and wise centaur] for water, for he is in a certain way friendly to human beings. 
+	1. τοῦ θηρὸς τὸ ὕδωρ αἰτοῦσιν, τοῖς γὰρ ἀνθρώποις φιλίος ἐστιν.  
 6. How and where must one seek the truth?
+	1. πῶς τοῦ τε τίνα τὴν ἀλήθειαν αἰτεῖν χρή; 
