@@ -21,6 +21,8 @@ quid? cum ==commiserari==, conqueri, et ex illius invidia ==deonerare== aliquid 
 # Translation
 what? when he started to symphasise, to complain, and to unload something out of the plots of his and through them against you, (when he started) to call to mind the established personal bound of the quaestor with the praetor, the mos maiorum, the constraints of the lot, are you able to go under the plot of his oration? please only see, and consider once and over again. it seems to me that danger is going to happen lest he not only obscures you with words, but also with his own gesture and also to dazzle you with the movement of his body, and lead you away from your instituts and cognition. 
 
+什么？当他开始表示同情、抱怨，把一部分人们对他的憎恶卸下来、转嫁到你身上，开始追述财务官与裁判官之间既定的亲密关系、祖辈的习俗、抽签的神圣性时，你能承受得住他那番话所招来的憎恶吗？你只管看吧，反复思量吧。因为在我看来，危险在于：他不仅会用言辞把你淹没，还会凭手势和身体的姿态，晃花你才智的视线，把你从既定的打算和思绪中引开。
+
 # Vocabulary
 
 1. commiseror, commiserārī, commiserātus sum v. dep.

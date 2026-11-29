@@ -21,6 +21,8 @@ ac si tibi nemo responsurus esset, tamen ipsam causam, ut ego arbitror, demonstr
 # Translation
 and if he is going to respond nothing to you, still you're not able to demonstrate the case itself as I assume: now you know not even this, that to you there will be a decisive contest with a man most skillful and prepared to speak, with whom there's only discussion, only dispute, only fight and contest with all oratory. this man's talent I praise so much that I will not fear, I approve of so much that I think I am able to be delighted by him more easily than to be captured. never will he oppress me with debate, never will he ruin me with any skill, never will he strive with his own talent to shake me in my mind or enfeeble me; I knew ways of attack and reasons of this entire man in terms of addressing a speech; often in these same things, often in contrary cases we engaged ourselves; he talked so contrary to me, ~~anyone you wish is talented~~ ***however much talented he is***, that he thinks some sort of judgement about his own talent is indeed going to take place. 
 
+而且，即便没有人要反驳你，我以为，你连案件本身也陈述不清；而现在你甚至都不想一想：你要与之较量的，是一个极其雄辩、极善于辞令的人，与他一忽儿要辩论说理，一忽儿要全力以赴地搏斗争胜。我称赞他的才智，却不因此畏惧；我认可他的才智，却认为自己更容易被他取悦，而不容易被他欺骗。他永远无法凭谋略压倒我，也永远无法用任何伎俩把我搞垮，更不会试图凭自己的才华来动摇和削弱我；这个人的一切攻势和论辩手法，我全都清楚；我们常常在相同的案件中、也常常在对立的案件中交手；他尽管有才，也会以这样的方式对我陈词，以至于他会觉得，人们甚至在就他的才华作出某种评判。
+
 # Vocabulary
 
 1. disertus, -a, -um adj.（最高级 disertissimus, -a, -um）
