@@ -54,12 +54,19 @@ reticentia = aposiopesis (ἀποσιώπησις) = obticentia/interruptio (Qui
 ≠ praecisio / praecisa oratio (Ibid. 9.2.57, cf. ad Her. 4.30) => not necessarily omission
 ```
 
-至于occultatio和praeteritio，Usher并未解释二者的区别而只是选择了前者，可能是Ad Her. 4.27.37的影响，而对于后者，则完全没有提及。通过对Perseus Library的全库检索，也没有发现praeteritio作为一个术语名词的出现。由此可见，Watson选择occultatio作为§28~29的评注中使用的术语或许是跟随了Usher的定例，但对于occultatio和praeteritio的区别，则与Usher没有关系。
+至于occultatio和praeteritio，Usher并未解释二者的区别而只是选择了前者，可能是来自Ad Her. 4.37，而对于后者，则完全没有提及。通过对Perseus Library的全库检索，也没有发现praeteritio作为一个术语名词的出现。由此可见，Watson选择occultatio作为§28~29的评注中使用的术语或许是跟随了Usher的定例，但对于occultatio和praeteritio的区别，则与Usher没有关系。
 
 11.24 
 
 ## Praeteritio何来？
 
-由此产生了一个问题：不像occultatio那样有Ad Her.作为原典来源，praeteritio这个用法是如何产生的？
+由此产生了一个问题：praeteritio这个用法是如何产生的？praeteritio在Oxford Latin Dictionary中没有收录，在Lewis-Short中则给出了Mart. Cap. 5, § 523这一条来源。这指向的是Martius Capella的*De nuptiis Philologiae et Mercurii*/*De septem disciplinis*这部作品，是一部约5世纪初至晚期创作的散韵交错（prosimetrum）的百科全书式寓言著作。
+
+de numpt. 5.523记载：
+
+> παραλειψις est praeteritio, cum \<quasi> praetermittentes quaedam nihilominus die\<c>imus
+> παραλειψις就是 praeteritio：当我们仿佛略过某些事情时，却仍然把它们说了出来
+
+而通过对于Martius Capella的查找，发现了另一位更早使用praeteritio一语的拉丁修辞学家Aquila Romanus，他留下的
 
 ## 
