@@ -108,4 +108,5 @@ Martius Capella, *De nuptiis* 5.562
 
 11.30 
 
-## praeteritio的数据分析
+## praeteritio的数据分析：建立praeteritio真假omission的标准
+目前正在对
