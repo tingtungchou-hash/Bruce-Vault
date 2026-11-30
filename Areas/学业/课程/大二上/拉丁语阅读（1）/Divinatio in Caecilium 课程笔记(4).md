@@ -86,5 +86,15 @@ de numpt. 5.523记载：
 | δοκοῦντές τι παραλιπεῖν | praetermittentes | 共用分词结构                         |
 | μηδὲν ἧττον             | nihilo minus     | 完全逐字对译的固定短语                    |
 | λέγωμεν                 | dicimus          | 由于引导词不同，一个为虚拟式一个为直陈式，但都是第一人称复数 |
-由此我们大致可以确定Praeteritio的传播脉络：它的概念是来自于希腊修辞学中的术语παράλειψις，这一概念至晚在三世纪在Aquila Romanus以二世纪的Alexander Numenius为底本创作的修辞学手册中被翻译为praeteritio，继而被Martius Capella使用
-## 
+由此我们大致可以确定Praeteritio的传播脉络：它的概念是来自于希腊修辞学中的术语παράλειψις，这一概念至晚在三世纪在Aquila Romanus以二世纪的Alexander Numenius为底本创作的修辞学手册中被翻译为praeteritio，继而被五世纪的Martius Capella使用；而occultatio则早在共和末期的ad Hrennium中即有出现，但大概并未在如praeteritio一样作为术语使用。大略进行了一番术语史的考证后，我想到可以用Thesaurus Linguae Latinae查证一下，二者在修辞学的语境下的释义如下：
+
+ThLL条目：Praeteritio
+![[Pasted image 20261130133631.png]]
+
+ThLL条目：Occultatio
+![[Pasted image 20261130133719.png]]
+
+可见praeteritio除了本文关心的用法外还有作为转折（transitio）的用法。praeteritio除了上文提及的之外
+11.30 
+
+## praeteritio的数据分析
