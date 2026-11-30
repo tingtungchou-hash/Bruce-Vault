@@ -112,18 +112,11 @@ Martius Capella, *De nuptiis* 5.562
 | Peudo-Cicero / Corfinius | *Rhetorica ad Herennium*                        | 4.26.35  | transitio                | transition           |
 | Quintilianus             | *Institutio oratoria*                           | 9.3.98   | transitio                | transitio            |
 | Quintilianus             | *Institutio oratoria*                           | 9.3.98   | occultatio               | omission             |
-| Alexander Numerius       | *Περὶ τῶν τῆς διανοίας καὶ τῆς λέξεως σχημάτων* | 23       | παρέλευψις               | omission             |
-| Aquila Romanus           | *De Figuris*                                    | 10       | παρέλευψις & praeteritio | omission             |
+| Alexander Numerius       | *Περὶ τῶν τῆς διανοίας καὶ τῆς λέξεως σχημάτων* | 23       | παράλειψις               | omission             |
+| Aquila Romanus           | *De Figuris*                                    | 10       | παράλειψις & praeteritio | omission             |
 | Consultus Fortunatianus  | *Ars Rhetorica*                                 | 2.26     | praeteritio              | transition, quaestio |
-| Martius Capella          | *De nuptiis Philologiae et Mercurii*            | 5.523    | παρέλευψις & praeteritio | omission             |
+| Martius Capella          | *De nuptiis Philologiae et Mercurii*            | 5.523    | παράλειψις & praeteritio | omission             |
 | Martius Capella          | *De nuptiis Philologiae et Mercurii*            | 5.555    | praeteritio              | transition           |
-
-细节备注：
-
-· Alexander Numerius 和 Aquila Romanus 对应的 Signifier 是希腊语 παρέλευψις。
-· Consultus Fortunatianus 对应的 Signified 列，原图中 transition 被划掉，旁边写有 quaestio。
-· Quintilianus 的第二行 Signifier 看起来像是 praeter occultatio。
-
 11.30 
 
 ## praeteritio的数据分析：建立praeteritio真假omission的标准
