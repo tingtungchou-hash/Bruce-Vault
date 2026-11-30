@@ -104,6 +104,8 @@ Martius Capella, *De nuptiis* 5.562
 
 但由于两段讨论的是一个开题的问题（inventio或是inducendum quaestionis），此处的praeteritio究竟是παράλειψις还是transitio，并不能确定（ThLL也注明"nisi ad β"），所以ThLL并没有影响原有关于praeteritio术语的生成和传播路径的判断。但是，ThLL的新出两处用法可以提示我们从Consultus Fortunatianus（4世纪晚期和5世纪初期）到Martius Capella（5世纪）的传抄过程。总结而言，我们大致可以确定Praeteritio的传播脉络：它的概念等同于希腊修辞学中的术语παράλειψις，这一概念至晚在三世纪在Aquila Romanus以二世纪的Alexander Numenius为底本创作的修辞学手册中被翻译为praeteritio，继而被五世纪的Martius Capella和Consultus Fortunatianus使用（至迟此时起praeteritio也开始指代transitio）；而occultatio则早在共和末期的ad Herennium中即有出现，但并未在如praeteritio一样作为术语使用，除了在ad Herennium中的一处出现外，仅在昆体良*Institutio oratoria* 9.3.98中出现（此时transitio和occultatio是分离的两种修辞）。
 
+![[Pasted image 20261130163106.png]]
+
 11.30 
 
 ## praeteritio的数据分析
