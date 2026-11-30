@@ -86,7 +86,7 @@ de numpt. 5.523记载：
 | δοκοῦντές τι παραλιπεῖν | praetermittentes | 共用分词结构                         |
 | μηδὲν ἧττον             | nihilo minus     | 完全逐字对译的固定短语                    |
 | λέγωμεν                 | dicimus          | 由于引导词不同，一个为虚拟式一个为直陈式，但都是第一人称复数 |
-由此我们大致可以确定Praeteritio的传播脉络：它的概念是来自于希腊修辞学中的术语παράλειψις，这一概念至晚在三世纪在Aquila Romanus以二世纪的Alexander Numenius为底本创作的修辞学手册中被翻译为praeteritio，继而被五世纪的Martius Capella使用；而occultatio则早在共和末期的ad Hrennium中即有出现，但大概并未在如praeteritio一样作为术语使用。大略进行了一番术语史的考证后，我想到可以用Thesaurus Linguae Latinae查证一下，二者在修辞学的语境下的释义如下：
+大略进行了一番术语史的考证后，我想到可以用Thesaurus Linguae Latinae查证一下，二者在修辞学的语境下的释义如下：
 
 ThLL条目：Praeteritio
 ![[Pasted image 20261130133631.png]]
@@ -94,7 +94,17 @@ ThLL条目：Praeteritio
 ThLL条目：Occultatio
 ![[Pasted image 20261130133719.png]]
 
-可见praeteritio除了本文关心的用法外还有作为转折（transitio）的用法。praeteritio除了上文提及的之外
+praeteritio除了上文提及的之外另有Consultus Fortunatianus，*Ars Rhetorica* 2.26.4、Martius Capella，*De nuptiis* 5.562两见，二者存在极为明显的改写关系：
+
+Consultus Fortunatianus, *Ars Rhetorica* 2.26.4
+> In quaestionibus inducendis quid obseruandum est? ut ..., **id est κατ’ αναλυσιν**, **aut per adiectionem aut per *praeteritionem* aut per concessionem aut per seiunctionem**, **id est αφορισμον**, **aut per admonitionem aut per dissimulatam propositionem aut per instructam propositionem aut per partitam aut per similitudinem superioris quaestionis** aut per similitudinem superioris responsionis **aut per inuersionem**, **id est cum** primo eam **quaestionem tractamus**, **quae secunda est, dehinc** primam. 
+
+Martius Capella, *De nuptiis* 5.562
+> Fit enim aut per solutionem, **id est κατα αναλυσιν**, **aut per adiectionem aut per *praeteritionem* aut per concessionem aut per reprehensionem aut per seiunctionem**, **id est αφορισμον**, **aut per admonitionem aut per dissimulatam propositionem** \[aut per repetitam] **aut per instructam aut per partitam aut per similitudinem superioris quaestionis** aut responsionis **aut per inuersionem**, **id est cum** primam illam **quaestionem tractamus**, **quae secunda est, dein quae prima**.
+
+但由于两段讨论的是一个开题的问题（inventio或是inducendum quaestionis），此处的praeteritio究竟是παράλειψις还是transitio，并不能确定（ThLL也注明"nisi ad β"），所以ThLL并没有影响原有关于praeteritio术语的生成和传播路径的判断。但是，ThLL的新出两处用法可以提示我们从Consultus Fortunatianus（4世纪晚期和5世纪初期）到Martius Capella（5世纪）的传抄过程。总结而言，我们大致可以确定Praeteritio的传播脉络：它的概念等同于希腊修辞学中的术语παράλειψις，这一概念至晚在三世纪在Aquila Romanus以二世纪的Alexander Numenius为底本创作的修辞学手册中被翻译为praeteritio，继而被五世纪的Martius Capella和Consultus Fortunatianus使用（至迟此时起praeteritio也开始指代transitio）；而occultatio则早在共和末期的ad Herennium中即有出现，但并未在如praeteritio一样作为术语使用，除了在ad Herennium中的一处出现外，仅在昆体良*Institutio oratoria* 9.3.98中出现（此时transitio和occultatio是分离的两种修辞）。
+
+
 11.30 
 
 ## praeteritio的数据分析

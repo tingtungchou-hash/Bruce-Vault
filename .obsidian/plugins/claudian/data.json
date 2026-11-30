@@ -2,14 +2,11 @@
   "tabManagerState": {
     "openTabs": [
       {
-        "tabId": "tab-1795950419744-x522r85",
-        "conversationId": "conv-1795950436717-l6c6ls1c2"
-      },
-      {
-        "tabId": "tab-1795956681885-gnge3nr",
-        "conversationId": "conv-1795956691177-2s5kczmtd"
+        "draftModel": "haiku",
+        "tabId": "tab-1796023540039-x4uw6no",
+        "conversationId": null
       }
     ],
-    "activeTabId": "tab-1795950419744-x522r85"
+    "activeTabId": "tab-1796023540039-x4uw6no"
   }
 }
