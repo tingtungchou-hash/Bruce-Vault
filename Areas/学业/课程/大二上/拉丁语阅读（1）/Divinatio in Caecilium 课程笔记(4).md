@@ -76,7 +76,7 @@ de numpt. 5.523记载：
 
 > Παράλειψις δέ ἐστιν, ὅταν δοκοῦντές τι παραλιπεῖν μηδὲν ἧττον λέγωμεν αὐτό, ὡς Δημοσθένης, ἀλλὰ τί ἐχρῆν με ποιεῖν, ἤδη γὰρ σὲ ἐρωτῶ, πάντα ταῦτα ἀφείς, Ἀμφίπολιν, Πύδναν, Ποτίδαιαν, οὐδενὸς τούτων μέμνημαι, Σέρριον δὲ καὶ Δορίσκον καὶ τὴν Πεπαρήθου πόρθησιν οὐδ’ εἰ γέγονεν οἶδα, καὶ πάλιν, ὅσα μὲν οὖν τοὺς χορευτὰς ἐναντιούμενος ἡμῖν ἀφεθῆναι τῆς στρατείας ἠνώχλησε, καὶ προβαλλόμενος καὶ χειροτονῶν αὑτὸν εἰς Διονύσια ἐπιμελητήν, ἐάσω, καὶ πάλιν, τὴν μὲν ἀσέλγειαν καὶ τὴν ὕβριν Μειδίου καὶ τὰ λοιπὰ ἄπειρα ὄντα κακὰ ἐάσω. καὶ οὔτε τόδε λέγω οὔτε τόδε, οὐδ’ ὡς ἠδίκησεν τὴν πόλιν οὗτος. καὶ πάλιν, οὔτε γὰρ τοὺς Ἑρμᾶς, οὓς ἐλωβήσατο, λέξω, οὔθ’ ὡς ηὐτομόλησεν εἰς Σικελίαν, ἀλλ’ ἔστω τούτων ἀμνηστεία μυρίων ὄντων. κʹ.
 >
-> Παράλειψις，即 praeteritio：当我们仿佛略过某事时，却仍然把它说了出来，正如德摩斯梯尼所说：“可是，我本该怎么办呢？我现在就问你：所有这些——安菲波利斯、皮德纳、波提狄亚——我都略过不提，一个也不提；至于塞尔里昂、多里斯科斯以及佩帕瑞托斯的劫掠，我甚至不知道是否发生过。再者，他反对我们让歌队队员免服兵役而惹出的种种麻烦，以及他自我推荐、让自己被选为狄奥尼索斯节总管一事，我都略过不提。再者，迈迪亚斯的放荡与蛮横，以及其他数不清的恶行，我也略过不提。我既不说这个，也不说那个，也不说他如何危害城邦。再者，他毁坏的那些赫尔墨斯像，我不说；他叛逃到西西里的事，我也不说；但就让这些事被遗忘吧，尽管它们多得数不清。”
+> Παράλειψις：当我们仿佛略过某事时，却仍然把它说了出来，正如德摩斯梯尼所说：“可是，我本该怎么办呢？我现在就问你：所有这些——安菲波利斯、皮德纳、波提狄亚——我都略过不提，一个也不提；至于塞尔里昂、多里斯科斯以及佩帕瑞托斯的劫掠，我甚至不知道是否发生过。再者，他反对我们让歌队队员免服兵役而惹出的种种麻烦，以及他自我推荐、让自己被选为狄奥尼索斯节总管一事，我都略过不提。再者，迈迪亚斯的放荡与蛮横，以及其他数不清的恶行，我也略过不提。我既不说这个，也不说那个，也不说他如何危害城邦。再者，他毁坏的那些赫尔墨斯像，我不说；他叛逃到西西里的事，我也不说；但就让这些事被遗忘吧，尽管它们多得数不清。”
 
 可以看到，在定义上Aquila Romanus对Alexander Numenius的定义几乎是直译：
 
@@ -104,7 +104,25 @@ Martius Capella, *De nuptiis* 5.562
 
 但由于两段讨论的是一个开题的问题（inventio或是inducendum quaestionis），此处的praeteritio究竟是παράλειψις还是transitio，并不能确定（ThLL也注明"nisi ad β"），所以ThLL并没有影响原有关于praeteritio术语的生成和传播路径的判断。但是，ThLL的新出两处用法可以提示我们从Consultus Fortunatianus（4世纪晚期和5世纪初期）到Martius Capella（5世纪）的传抄过程。总结而言，我们大致可以确定Praeteritio的传播脉络：它的概念等同于希腊修辞学中的术语παράλειψις，这一概念至晚在三世纪在Aquila Romanus以二世纪的Alexander Numenius为底本创作的修辞学手册中被翻译为praeteritio，继而被五世纪的Martius Capella和Consultus Fortunatianus使用（至迟此时起praeteritio也开始指代transitio）；而occultatio则早在共和末期的ad Herennium中即有出现，但并未在如praeteritio一样作为术语使用，除了在ad Herennium中的一处出现外，仅在昆体良*Institutio oratoria* 9.3.98中出现（此时transitio和occultatio是分离的两种修辞）。
 
-![[Pasted image 20261130163106.png]]
+总结如下表：
+
+| Author                   | Work                                            | Citation | Signifier                | Signified            |
+| ------------------------ | ----------------------------------------------- | -------- | ------------------------ | -------------------- |
+| Peudo-Cicero / Corfinius | *Rhetorica ad Herennium*                        | 4.27.37  | occultatio               | omission             |
+| Peudo-Cicero / Corfinius | *Rhetorica ad Herennium*                        | 4.26.35  | transitio                | transition           |
+| Quintilianus             | *Institutio oratoria*                           | 9.3.98   | transitio                | transitio            |
+| Quintilianus             | *Institutio oratoria*                           | 9.3.98   | occultatio               | omission             |
+| Alexander Numerius       | *Περὶ τῶν τῆς διανοίας καὶ τῆς λέξεως σχημάτων* | 23       | παρέλευψις               | omission             |
+| Aquila Romanus           | *De Figuris*                                    | 10       | παρέλευψις & praeteritio | omission             |
+| Consultus Fortunatianus  | *Ars Rhetorica*                                 | 2.26     | praeteritio              | transition, quaestio |
+| Martius Capella          | *De nuptiis Philologiae et Mercurii*            | 5.523    | παρέλευψις & praeteritio | omission             |
+| Martius Capella          | *De nuptiis Philologiae et Mercurii*            | 5.555    | praeteritio              | transition           |
+
+细节备注：
+
+· Alexander Numerius 和 Aquila Romanus 对应的 Signifier 是希腊语 παρέλευψις。
+· Consultus Fortunatianus 对应的 Signified 列，原图中 transition 被划掉，旁边写有 quaestio。
+· Quintilianus 的第二行 Signifier 看起来像是 praeter occultatio。
 
 11.30 
 

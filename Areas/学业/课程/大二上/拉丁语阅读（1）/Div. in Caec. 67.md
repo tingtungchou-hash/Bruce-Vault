@@ -13,10 +13,13 @@ tags:
 ---
 
 # Original Text
+nuper Cn. Domitium scimus M. Silano diem dixisse propter unius hominis Aegritomari, paterni amici atque hospitis, iniurias. neque enim magis animos hominum nocentium res umquam ulla commovit quam haec maiorum consuetudo longo intervallo repetita ac relata, sociorum querimoniae delatae ad hominem non inertissimum, susceptae ab eo qui videbatur eorum fortunas fide diligentiaque sua posse defendere.
 
 # Text Analysis
+nuper Cn. Domitium scimus M. Silano diem dixisse propter unius hominis Aegritomari, paterni amici atque hospitis, iniurias. neque enim magis animos hominum nocentium res umquam ulla ***commovit*** quam haec maiorum consuetudo longo intervallo repetita ac relata, sociorum querimoniae delatae ad hominem non inertissimum, susceptae ab eo qui videbatur eorum fortunas fide diligentiaque sua posse defendere.
 
 # Translation
+recently we know Cn. Domitius to had said a day to Marcus Silanus because of injuries of one man, Aegritomarus, the paternal friend and guest. nor indeed 
 
 # Vocabulary
 

@@ -4,8 +4,8 @@
   "title": "Create blank note in Obsidian vault",
   "titleGenerationStatus": "success",
   "createdAt": 1796024169124,
-  "updatedAt": 1796026886019,
-  "lastResponseAt": 1796026886019,
+  "updatedAt": 1796040580381,
+  "lastResponseAt": 1796040580380,
   "sessionId": "706df22b-ac12-47ca-b807-edd045a56da1",
   "selectedModel": "haiku",
   "providerState": {
@@ -14,12 +14,12 @@
   "currentNote": "Areas/学业/课程/大二上/古希腊罗马史/古希腊罗马史-导航.md",
   "usage": {
     "model": "haiku",
-    "inputTokens": 235,
+    "inputTokens": 1231,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 53376,
+    "cacheReadInputTokens": 93824,
     "contextWindow": 200000,
     "contextWindowIsAuthoritative": true,
-    "contextTokens": 53611,
-    "percentage": 27
+    "contextTokens": 95055,
+    "percentage": 48
   }
 }

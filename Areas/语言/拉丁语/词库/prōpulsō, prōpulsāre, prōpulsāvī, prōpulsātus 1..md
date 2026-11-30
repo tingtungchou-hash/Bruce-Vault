@@ -25,4 +25,5 @@ status: seedling
 - [[repellō, repellere, reppulī, repulsus 3]] — to drive back
 
 ## 复习提示
+- 本课出现：Div. in Caec. 66，iniūriās prōpulsāre（击退侵害）
 
