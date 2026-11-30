@@ -13,8 +13,10 @@ tags:
 ---
 
 # Original Text
+Vbi hoc quaestori Caecilio, viro optimo et homini aequissimo, nuntiatum est, vocari ad se Agonidem iubet; iudicium dat statim, SI PARET EAM SE ET SVA VENERIS ESSE DIXISSE. iudicant recuperatores id quod necesse erat; neque enim erat cuiquam dubium quin illa dixisset. iste in possessionem bonorum mulieris intrat, ipsam Veneri in servitutem adiudicat; deinde bona vendit, pecuniam redigit. ita dum pauca mancipia Veneris nomine Agonis ac religione retinere vult, fortunas omnis libertatemque suam istius iniuria perdidit. Lilybaeum Verres venit postea; rem cognoscit, factum improbat, cogit quaestorem suum pecuniam, quam ex Agonidis bonis redegisset, eam mulieri omnem adnumerare et reddere. 
 
 # Text Analysis
+Vbi hoc quaestori Caecilio, viro optimo et homini aequissimo, nuntiatum est, vocari ad se Agonidem iubet; iudicium dat statim, SI PARET EAM SE ET SVA VENERIS ESSE DIXISSE. iudicant recuperatores id quod necesse erat; neque enim erat cuiquam dubium quin illa dixisset. iste in possessionem bonorum mulieris intrat, ipsam Veneri in servitutem adiudicat; deinde bona vendit, pecuniam redigit. ita dum pauca mancipia Veneris nomine Agonis ac religione retinere vult, fortunas omnis libertatemque suam istius iniuria perdidit. Lilybaeum Verres venit postea; rem cognoscit, factum improbat, cogit quaestorem suum pecuniam, quam ex Agonidis bonis redegisset, eam mulieri omnem adnumerare et reddere. 
 
 # Translation
 
