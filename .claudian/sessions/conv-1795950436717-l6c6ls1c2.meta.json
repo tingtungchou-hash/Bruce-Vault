@@ -4,8 +4,8 @@
   "title": "Identify Latin verb form dedissetis",
   "titleGenerationStatus": "success",
   "createdAt": 1795950436717,
-  "updatedAt": 1796010472120,
-  "lastResponseAt": 1796010472120,
+  "updatedAt": 1796015531471,
+  "lastResponseAt": 1796015531471,
   "sessionId": "f48ca57a-b115-4432-bb5a-6cbc7b9e3cf0",
   "selectedModel": "haiku",
   "providerState": {
@@ -14,12 +14,12 @@
   "currentNote": "Areas/学业/课程/大二上/拉丁语阅读（1）/Div. in Caec. 49.md",
   "usage": {
     "model": "haiku",
-    "inputTokens": 152,
+    "inputTokens": 303,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 146432,
+    "cacheReadInputTokens": 179072,
     "contextWindow": 200000,
     "contextWindowIsAuthoritative": true,
-    "contextTokens": 146584,
-    "percentage": 73
+    "contextTokens": 179375,
+    "percentage": 90
   }
 }

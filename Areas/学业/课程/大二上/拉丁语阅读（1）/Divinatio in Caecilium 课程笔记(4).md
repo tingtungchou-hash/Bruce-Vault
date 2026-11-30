@@ -67,12 +67,12 @@ de numpt. 5.523记载：
 > παραλειψις est praeteritio, cum \<quasi> praetermittentes quaedam nihilominus die\<c>imus
 > παραλειψις就是 praeteritio：当我们仿佛略过某些事情时，却仍然把它们说了出来
 
-而通过对于Martius Capella的查找，发现了另一位更早使用praeteritio一语的拉丁修辞学家，活跃在三世纪下半叶的Aquila Romanus，他留下了一部*de Figuris*，其中记载：
+而通过对于Martius Capella的查找，发现了另一位更早使用praeteritio一语的拉丁修辞学家，活跃在三世纪下半叶的Aquila Romanus，他留下了一部*de Figuris*，其中（§10）记载：
 
 > Παραλειψις, praeteritio. Frequens est huius figurae usus, ubi quasi praetermittentes quaedam nihilo minus dicimus, sicut pro Milone tota illa quaestio inducta est, qua docet e re publica ⟨fuisse⟩ occidi Clodium: 'Quod si non possem, inquit, diluere crimen, ut dilui, tamen gloriose haec praedicare Miloni liceret'. Item de domo sua contra Clodium: 'Uidesne ⟨me⟩ non radicitus euellere totum tribunatum tuum?' et cetera [inquit] . Quae praetermittere se ait, nihilo minus dicit. Utemur autem hoc adiumento in his, quae infirma uel inuidiosa nobis futura sunt, si directo dicantur. 
 > Παραλειψις，即 praeteritio。这种修辞格的用法很常见：当我们仿佛略过某些事情时，却仍然把它们说了出来。正如在《为米洛辩护》中引入了整个那一问题，他在其中表明杀死克洛狄乌斯是对国家有利的：“因为如果我不能像我已经洗清的那样洗清罪名，”他说，“那么米洛至少也可以光荣地宣扬这些事。”同样，在《论自己的住宅》中反驳克洛狄乌斯时，他说：“你难道看不出，我并没有把你的整个保民官职位连根拔起吗？”他声称要略过的那些事，却仍然说了出来。然而，我们将使用这一辅助手段来处理那些如果直接说出来就会对我们不利或招致憎恨的事情。
 
-而Aquila Romanus的来源，根据四世纪的修辞学家Julius Rufinianus（preaf.），主要是二世纪的希腊语修辞学家Alexander Numenius，他的定义如下：
+而Aquila Romanus的来源，根据四世纪的修辞学家Julius Rufinianus（*De Figuris Sententiarum et elocutionis* preaf.），主要是二世纪的希腊语修辞学家Alexander Numenius，他的定义如下：
 
 > Παράλειψις δέ ἐστιν, ὅταν δοκοῦντές τι παραλιπεῖν μηδὲν ἧττον λέγωμεν αὐτό, ὡς Δημοσθένης, ἀλλὰ τί ἐχρῆν με ποιεῖν, ἤδη γὰρ σὲ ἐρωτῶ, πάντα ταῦτα ἀφείς, Ἀμφίπολιν, Πύδναν, Ποτίδαιαν, οὐδενὸς τούτων μέμνημαι, Σέρριον δὲ καὶ Δορίσκον καὶ τὴν Πεπαρήθου πόρθησιν οὐδ’ εἰ γέγονεν οἶδα, καὶ πάλιν, ὅσα μὲν οὖν τοὺς χορευτὰς ἐναντιούμενος ἡμῖν ἀφεθῆναι τῆς στρατείας ἠνώχλησε, καὶ προβαλλόμενος καὶ χειροτονῶν αὑτὸν εἰς Διονύσια ἐπιμελητήν, ἐάσω, καὶ πάλιν, τὴν μὲν ἀσέλγειαν καὶ τὴν ὕβριν Μειδίου καὶ τὰ λοιπὰ ἄπειρα ὄντα κακὰ ἐάσω. καὶ οὔτε τόδε λέγω οὔτε τόδε, οὐδ’ ὡς ἠδίκησεν τὴν πόλιν οὗτος. καὶ πάλιν, οὔτε γὰρ τοὺς Ἑρμᾶς, οὓς ἐλωβήσατο, λέξω, οὔθ’ ὡς ηὐτομόλησεν εἰς Σικελίαν, ἀλλ’ ἔστω τούτων ἀμνηστεία μυρίων ὄντων. κʹ.
 >
@@ -86,5 +86,5 @@ de numpt. 5.523记载：
 | δοκοῦντές τι παραλιπεῖν | praetermittentes | 共用分词结构                         |
 | μηδὲν ἧττον             | nihilo minus     | 完全逐字对译的固定短语                    |
 | λέγωμεν                 | dicimus          | 由于引导词不同，一个为虚拟式一个为直陈式，但都是第一人称复数 |
-由此大致可以确定praeteritio这一术语是通过对于希腊语术语Παράλειψις
+由此我们大致可以确定Praeteritio的传播脉络：它的概念是来自于希腊修辞学中的术语παράλειψις，这一概念至晚在三世纪在Aquila Romanus以二世纪的Alexander Numenius为底本创作的修辞学手册中被翻译为praeteritio，继而被Martius Capella使用
 ## 
