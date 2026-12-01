@@ -32,5 +32,6 @@ status: seedling
 - [[exeō, exīre, exiī, exitus irreg.]] (走出去、离开)
 
 ## 复习提示
+- 本课出现：Div. in Caec. 68，serpere ac prōdīre coeperit（开始蔓延、扩展）
 - prōdeō (向前走/出来) vs. prōdō (交出)——形近但不同词！后者来自 *prō- + dō*
 - 古体 prōdinunt = prōdeunt，阅读早期文本时会遇到

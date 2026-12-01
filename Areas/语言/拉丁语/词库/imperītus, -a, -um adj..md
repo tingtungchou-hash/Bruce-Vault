@@ -27,5 +27,6 @@ status: seedling
 - [[rudis, -e]] (生疏的、粗野的——近义词)
 
 ## 复习提示
+- 本课出现：Div. in Caec. 68，imperītōs adulēscentulōs（无经验的年轻后生，与 honestissimī / fortissimī 对举）
 - 支配属格：*imperītus + gen.* = "对……无经验/无知"
 - 本课绝对用法（不带属格），仅作形容词修饰 *hominēs*，与 *temerāriōs* 并列
