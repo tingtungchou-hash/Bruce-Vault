@@ -1,0 +1,25 @@
+{
+  "id": "conv-1796116249212-o5psl1hf9",
+  "providerId": "claude",
+  "title": "Split a column into six columns",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796116249212,
+  "updatedAt": 1796116339560,
+  "lastResponseAt": 1796116339560,
+  "sessionId": "c967608d-9bd0-45e0-bab8-e55aae128080",
+  "selectedModel": "haiku",
+  "providerState": {
+    "providerSessionId": "c967608d-9bd0-45e0-bab8-e55aae128080"
+  },
+  "currentNote": "+inbox/Mastronarde单词Principal Parts总表.md",
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 324,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 40448,
+    "contextWindow": 200000,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 40772,
+    "percentage": 20
+  }
+}

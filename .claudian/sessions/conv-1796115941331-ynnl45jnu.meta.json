@@ -1,0 +1,25 @@
+{
+  "id": "conv-1796115941331-ynnl45jnu",
+  "providerId": "claude",
+  "title": "Compile Greek verb principal parts with meanings",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796115941331,
+  "updatedAt": 1796116178640,
+  "lastResponseAt": 1796116178640,
+  "sessionId": "5edbb1ad-632b-4c5a-a188-a49b9b387276",
+  "selectedModel": "haiku",
+  "providerState": {
+    "providerSessionId": "5edbb1ad-632b-4c5a-a188-a49b9b387276"
+  },
+  "currentNote": "Areas/语言/古希腊语/笔记/Introduction to Attic Greek/Mastronarde单词总表.md",
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 13463,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 51712,
+    "contextWindow": 200000,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 65175,
+    "percentage": 33
+  }
+}
