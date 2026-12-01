@@ -4,8 +4,8 @@
   "title": "Explain Italian \"except\" and \"besides\" expressions",
   "titleGenerationStatus": "success",
   "createdAt": 1796121783055,
-  "updatedAt": 1796128225094,
-  "lastResponseAt": 1796128225094,
+  "updatedAt": 1796131551167,
+  "lastResponseAt": 1796131551167,
   "sessionId": "f11f0738-af76-4a1d-ba9e-1ec87ef9e4b4",
   "selectedModel": "haiku",
   "providerState": {
@@ -14,12 +14,12 @@
   "currentNote": "Areas/学业/课程/大二上/公共初级意大利语/第二十三课 26-12-1 公初意.md",
   "usage": {
     "model": "haiku",
-    "inputTokens": 147,
+    "inputTokens": 143,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 72704,
+    "cacheReadInputTokens": 79104,
     "contextWindow": 200000,
     "contextWindowIsAuthoritative": true,
-    "contextTokens": 72851,
-    "percentage": 36
+    "contextTokens": 79247,
+    "percentage": 40
   }
 }
