@@ -4,8 +4,8 @@
   "title": "Translate Latin future and participle verb forms",
   "titleGenerationStatus": "success",
   "createdAt": 1796182231136,
-  "updatedAt": 1796190538258,
-  "lastResponseAt": 1796190538258,
+  "updatedAt": 1796193570926,
+  "lastResponseAt": 1796193570926,
   "sessionId": "5143806c-56e6-40e2-9b66-351d4e9f935d",
   "selectedModel": "haiku",
   "providerState": {
@@ -14,12 +14,12 @@
   "currentNote": "Areas/语言/古希腊语/笔记/Introduction to Attic Greek/Mastronarde Greek - Unit 18 练习.md",
   "usage": {
     "model": "haiku",
-    "inputTokens": 638,
+    "inputTokens": 2558,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 167936,
+    "cacheReadInputTokens": 177152,
     "contextWindow": 200000,
     "contextWindowIsAuthoritative": true,
-    "contextTokens": 168574,
-    "percentage": 84
+    "contextTokens": 179710,
+    "percentage": 90
   }
 }
