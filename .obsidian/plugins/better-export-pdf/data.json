@@ -14,18 +14,18 @@
   "concurrency": "5",
   "version": "2",
   "prevConfig": {
-    "pageSize": "A3",
-    "marginType": "2",
+    "pageSize": "A4",
+    "marginType": "3",
     "showTitle": true,
-    "open": true,
+    "open": false,
     "scale": 89,
     "landscape": false,
-    "marginTop": "10",
-    "marginBottom": "10",
-    "marginLeft": "20",
-    "marginRight": "20",
-    "displayHeader": true,
-    "displayFooter": true,
+    "marginTop": "20",
+    "marginBottom": "30",
+    "marginLeft": "15",
+    "marginRight": "15",
+    "displayHeader": false,
+    "displayFooter": false,
     "cssSnippet": "0"
   }
 }
