@@ -24,4 +24,20 @@ no safety of the republic is greater than that those who accuse another fear no 
 
 # Vocabulary
 
+## discrimen, discriminis
+
+- 原形 discrimen, discriminis, n.：决定性关头、危急、险境；另义"区别"
+- 形式：宾格单数，随介词 in（in + 宾格，表"进入某种处境"）；in discrimen existimationis venire 即"陷入名誉的险境"
+- 语境：qui se ipsos in discrimen existimationis venire arbitrati sunt —— 那些自认为将陷入名誉险境的人
+- Watson：庭审对控告者而言是关键而具决定性的一刻，其整个事业与声誉系于此；西塞罗在此反客为主，暗示真正走到这一转折点的与其说是他本人，不如说是整个元老等级（cf. Ver. II.1.2 Nunc in ipso discrimine ordinis iudiciorumque uestrorum）
+- 义：险境、决定性关头
+
+## requiret
+
+- 原形 requiro, requirere, requisivi, requisitus：寻找、索回；此处取"感到缺少、怀念、觉得失落"之义
+- 形式：将来时直陈式主动第三人称单数（requiret；非完成时虚拟式 requisierit）
+- 语境：nihil de suis veteribus ornamentis requiret —— 他不会觉得自己少了任何旧日的荣衔
+- Watson：取 requiret（P 及 scholiast；M 作 requirit），因 ueteribus 指向将来、且上下句有时态由现在向将来的推进；scholiast 释作 non sentiet sibi deesse aliquid ex his rebus quas numquam habuit，即"他不会觉得自己缺少那些从未拥有过的东西"
+- 义：感到缺少、觉得失落
+
 # Grammar

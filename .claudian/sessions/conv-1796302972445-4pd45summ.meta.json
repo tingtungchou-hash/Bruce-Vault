@@ -4,8 +4,8 @@
   "title": "Check word order of a sentence",
   "titleGenerationStatus": "success",
   "createdAt": 1796302972445,
-  "updatedAt": 1796374844671,
-  "lastResponseAt": 1796374844671,
+  "updatedAt": 1796378357203,
+  "lastResponseAt": 1796378357203,
   "sessionId": "4aab5fb6-4056-4eba-b724-4c0544d782ac",
   "selectedModel": "haiku",
   "providerState": {
@@ -14,12 +14,12 @@
   "currentNote": "Areas/学业/课程/大二上/公共初级意大利语/第二十四课 26-12-3 公初意.md",
   "usage": {
     "model": "haiku",
-    "inputTokens": 2254,
+    "inputTokens": 166,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 84608,
+    "cacheReadInputTokens": 110080,
     "contextWindow": 200000,
     "contextWindowIsAuthoritative": true,
-    "contextTokens": 86862,
-    "percentage": 43
+    "contextTokens": 110246,
+    "percentage": 55
   }
 }
