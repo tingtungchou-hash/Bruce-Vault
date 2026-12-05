@@ -102,7 +102,7 @@ tags: [language/greek]
 6. ταῦτα δέκα ἡμέρας ηὐχόμεθα τοῖς θεοῖς. τίνα δὲ νῦν τύχην παρέξουσι τῷ κοινῷ τῶν Ἐλλήνων στρατῷ; 
 	1. for these 10 days we prayed to the gods. now they will furnish some fate to the allied army of the Greeks. 
 7. τῷ προτέρῳ ἔτει περὶ τῶν χρημάτων οὐκ ἐπειθόμεθα τῷ βαρβάρῳ τυράννῳ, οὐδὲ φόρον αὐτῷ αὖθις οἴσομεν. 
-	1. in the previous year we obey the hurting tyrant around the things 
+	1. in the previous year we obeyed the foreign tyrant around the things, and we will not carry the payment in the future.  
 
 ## IV. Render into Greek.
 
