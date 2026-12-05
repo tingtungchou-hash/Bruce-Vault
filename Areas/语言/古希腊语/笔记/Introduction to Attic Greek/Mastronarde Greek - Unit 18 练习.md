@@ -89,13 +89,20 @@ tags: [language/greek]
 
 ## III. Reading.
 
-1. Δαρείου καὶ Παρυσάτιδος [gen. of “Parysatis,” name of the wife of Darius II, king of Persia 423–404 b.c.e.] γίγνονται παῖδες δύο [“two”]. ἐπεὶ [“when”] δ’ ὁ Δαρεῖος ἔμελλε ἀποθανεῖσθαι, ἐβούλετο τοὺς παῖδας παρεῖναι [“be present,” from παρα + εἰμί]. ἀγγέλους δὲ πέμπει οἳ καλοῦσι Κῦρον, ὁ δ’ ἀφικνεῖται παρὰ τὸν πατέρα. ὕστερον δ’ ὁ Κῦρος περὶ τῇ ἀρχῇ πρὸς τὸν ἀδελφὸν ἀδίκως μαχεῖται καὶ οὔτ’ εὖ πράξει οὔτε νίκην οἴσεται, ἀλλ’ ἐν τῇ μάχῃ πεσεῖται. τέλος δ’ ὁ ἀδελφὸς ἄρξει ἀντ’ ἐκείνου.
+1. Δαρείου καὶ Παρυσάτιδος [gen. of “Parysatis,” name of the wife of Darius II, king of Persia 423–404 b.c.e.] γίγνονται παῖδες δύο [“two”]. ἐπεὶ [“when”] δ’ ὁ Δαρεῖος ἔμελλε ἀποθανεῖσθαι, ἐβούλετο τοὺς παῖδας παρεῖναι [“be present,” from παρα + εἰμί]. ἀγγέλους δὲ πέμπει οἳ καλοῦσι Κῦρον, ὁ δ’ ἀφικνεῖται παρὰ τὸν πατέρα. ὕστερον δ’ ὁ Κῦρος περὶ τῇ ἀρχῇ πρὸς τὸν ἀδελφὸν ἀδίκως μαχεῖται καὶ οὔτ’ εὖ πράξει οὔτε νίκην οἴσεται, ἀλλ’ ἐν τῇ μάχῃ πεσεῖται. τέλος δ’ ὁ ἀδελφὸς ἄρξει ἀντ’ ἐκείνου. 
+	1. two children or Darius and Parysatis are born. when Darius was about to die, he wanted two children to be present. he sends messengers who tell Cyrus, who arrives at the side of his father. later Cyrus will fight in his rule against his brother and will neither fare well nor win victory, but will suffer in the battle. the brother will start the feat instead of him.  
 2. οὔποτε μαθήσῃ, ὦ πονηρέ, οὐδ’ ἐκεῖνα τὰ μικρά· καλὸν γὰρ δόξει τοῖς πολίταις μὴ πείθεσθαι ταῦτα λέγειν μήτε χρήμασι μήτε πληγαῖς. 
-3. Κέφαλος, ὁ τοῦ Λυσίου [“Lysias,” gen.] πατήρ, πείθεται μὲν ὑπὸ Περικλέους [“Pericles,” gen.] εἰς τὴν τῶν Ἀθηναίων χώραν ἀφικέσθαι [“come to,” inf.], χρόνον δὲ μακρὸν ἐκεῖ οἰκεῖ καὶ πλούσιος γίγνεται.
-4. ὦ ἄνδρες, ποιεῖτε ἀγαθὰ τὸν δῆμον τὸν αὐτὸν τρόπον ὃν οἱ πατέρες ποτὲ ἐποίουν.
-5. ἡ ἀρετὴ καὶ ἡ ἡδονὴ διαφέρουσιν· ἡ μὲν γὰρ πρὸς τὰ καλὰ τῇ ψυχῇ ἡγήσεται, ἡ δ’ ἀνάξιον [“unworthy,” with gen. complement] ποιήσει τινὰ τοῦ ἐπαινεῖσθαι.
-6. ταῦτα δέκα ἡμέρας ηὐχόμεθα τοῖς θεοῖς. τίνα δὲ νῦν τύχην παρέξουσι τῷ κοινῷ τῶν Ἐλλήνων στρατῷ;
-7. τῷ προτέρῳ ἔτει περὶ τῶν χρημάτων οὐκ ἐπειθόμεθα τῷ βαρβάρῳ τυράννῳ, οὐδὲ φόρον αὐτῷ αὖθις οἴσομεν.
+	1. never will you understand, o wicked man, that great thing, because it seems good that the citizens do not be persuaded to tell these things either by goods nor by blows.   
+3. Κέφαλος, ὁ τοῦ Λυσίου [“Lysias,” gen.] πατήρ, πείθεται μὲν ὑπὸ Περικλέους [“Pericles,” gen.] εἰς τὴν τῶν Ἀθηναίων χώραν ἀφικέσθαι [“come to,” inf.], χρόνον δὲ μακρὸν ἐκεῖ οἰκεῖ καὶ πλούσιος γίγνεται. 
+	1. Cephalus, father of Lysias, is persuaded by Pericles into the land of the Athenians, and for a long time lives here and becomes rich. 
+4. ὦ ἄνδρες, ποιεῖτε ἀγαθὰ τὸν δῆμον τὸν αὐτὸν τρόπον ὃν οἱ πατέρες ποτὲ ἐποίουν. 
+	1. O men, do good to the people in the same way as fathers did some time before. 
+5. ἡ ἀρετὴ καὶ ἡ ἡδονὴ διαφέρουσιν· ἡ μὲν γὰρ πρὸς τὰ καλὰ τῇ ψυχῇ ἡγήσεται, ἡ δ’ ἀνάξιον [“unworthy,” with gen. complement] ποιήσει τινὰ τοῦ ἐπαινεῖσθαι. 
+	1. virtue varies from pleasure; because one will lead to the beautiful with soul, while the other will do something unworthy of praise.  
+6. ταῦτα δέκα ἡμέρας ηὐχόμεθα τοῖς θεοῖς. τίνα δὲ νῦν τύχην παρέξουσι τῷ κοινῷ τῶν Ἐλλήνων στρατῷ; 
+	1. for these 10 days we prayed to the gods. now they will furnish some fate to the allied army of the Greeks. 
+7. τῷ προτέρῳ ἔτει περὶ τῶν χρημάτων οὐκ ἐπειθόμεθα τῷ βαρβάρῳ τυράννῳ, οὐδὲ φόρον αὐτῷ αὖθις οἴσομεν. 
+	1. in the previous year we obey the hurting tyrant around the things 
 
 ## IV. Render into Greek.
 
