@@ -17,8 +17,8 @@ est adhuc, id quod vos omnis admirari video, non Verres, sed Q. Mucius. quid eni
 # Text Analysis
 est adhuc, id quod vos omnis admirari video, non Verres, sed Q. Mucius. quid enim facere potuit elegantius ad hominum existimationem, aequius ad levandam mulieris calamitatem, vehementius ad quaestoris libidinem coercendam? summe haec omnia mihi videntur esse laudanda. sed \[==repente== e vestigio] ex homine \[==tamquam== aliquo Circaeo poculo] factus est Verres; rediit ad se atque ad mores suos; nam ex illa pecunia magnam partem ad se vertit, mulieri reddidit ==quantulum== visum est. 
 
-# Translation
-till now, what I see you are all surprised by, is not Verres, but Quintus Muscius. what then was he (Verres) able to do more elegantly for the sake of the judgement of people, more equally for the sake of alleviating the misfortune of the woman, more ably for the sake of supress the lust of the quaestor? these all seems to me should be praised at most. but suddenly and from a man just as ***if by some Circean drink he is made into Verres*** ~~Verres is done by some Circean drink cup~~; he came back to himself and to his own habits; for from that money he turned a great part to himself, to the woman he seemed to return such little. 
+# Translation 
+till now, what I see you are all surprised by, is not Verres, but Quintus Muscius (Scaevola). what then was he (Verres) able to do more elegantly for the sake of the judgement of people, more equally for the sake of alleviating the misfortune of the woman, more ably for the sake of supress the lust of the quaestor? these all seems to me should be praised at most. but suddenly and from a man just as ***if by some Circean drink he is made into Verres*** ~~Verres is done by some Circean drink cup~~; he came back to himself and to his own habits; for from that money he turned a great part to himself, to the woman he seemed to return such little. 
 
 至此——我看你们大家都在惊叹——他还是昆图斯·穆基乌斯，而不是维勒斯。因为，就人的声誉而言，还有什么能比他做得更体面？就减轻那女人的灾难而言，还有什么更公正？就约束财务官的贪欲而言，还有什么更严厉？在我看来，这一切都应当受到最高的赞扬。但是突然间，仿佛被某种喀耳刻的魔药一变，他从一个人变成了维勒斯；他恢复了自己的本色、自己的习性；因为那笔钱，他把大部分据为己有，只把在他看来微不足道的一点还给了那女人。
 
