@@ -26,6 +26,8 @@ me saepe esse ==pollicitum==, saepe ostendisse **dicebant**,
 # Translation 
 Since I had been a quaestor in Sicily, judges, and had left that province in such a way that I had left to the Sicilians pleasant and long-standing memory of my quaestorship and my name, it had so happened that people thought since defence was given for their fortunes, much in their many old patrons, but no less in me. For which reason, the plundered and crushed now always all came to me publicly, in order that I take the case and defence of all their fortunes. They said that I often promised, had often shown myself, and would not be absent from their interests, if the time had come at which they requires something from me.  
 
+诸位陪审法官，我曾作为财务官在西西里任职，并且离任时给全体西西里人留下了关于我的财务官任期和我本人名声的愉快而长久的记忆。结果，他们认为，在众多旧日的保护人身上固然有最大的庇护，在我身上也并非没有庇护可以保障他们的财产。因此，如今他们遭到劫掠和蹂躏，全体多次以城邦的名义来到我这里，要我承担起他们全部财产的案件和辩护。他们说，我曾多次许诺、多次表明：一旦到了某个时机，他们对我有所请求，我绝不会坐视他们的利益受损。
+
 # Vocabulary
 
 1. cum ... tum（关联连词组合）

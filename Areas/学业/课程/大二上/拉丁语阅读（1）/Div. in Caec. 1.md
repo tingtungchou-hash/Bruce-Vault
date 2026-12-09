@@ -25,6 +25,8 @@ tags:
 # Translation 
 If anyone of you, judges, or anyone of those who are present, ***happens to*** marvel~~s~~ ~~hard~~ at that I, who is engaged in cases and public jurisdiction for that many years in such a way that I had defended many while attacked nobody, now suddenly with changed will descend into accusation, then he, if he had knew the reason and reasoning of my decision, he will both approve in one go what I do and think that in this case, ~~nothing~~ ***no one*** is actually ~~laid forth by~~ ***preferred to*** me as an advocate
 
+诸位陪审法官，如果在座各位或者旁听者中，有人感到奇怪：我多年来在公共案件和审判中一向如此行事，为许多人辩护，从未伤害过任何人，如今却突然改变心意，降身去当控告人；那么，只要他了解我这番打算的缘由和道理，他就会既赞成我所做的事，又必定会认为，在这桩案件中，绝不该有哪个控告人被置于我之上。
+
 # Vocabulary 
 
 1. forte（adv.）

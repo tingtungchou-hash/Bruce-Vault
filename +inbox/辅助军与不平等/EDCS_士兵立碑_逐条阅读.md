@@ -216,7 +216,7 @@ Marcus Aurelius Paetus，享年四十六岁，服役二十五年；他是翼队�
 
 **中文译文**
 
-献给朱庇特至善至伟。Barsemis Abbei，Firma 具装骑兵翼队 decurio、Osrhoeni 部队成员、Hemesenorum 千人大队 magister，原籍 Carrhae；他与妻子 Aurelia Iulia 欣然还愿。Aurelia Thicimim、Aurelia Salia 及女儿 Barsimia Titia、孙女们与上述诸人共同立碑。
+献给朱庇特至善至伟。Barsemis Abbei，==Firma 具装骑兵翼队 decurio、Osrhoeni 部队成员、Hemesenorum 千人大队 magister==，原籍 Carrhae；他与妻子 Aurelia Iulia 欣然还愿。Aurelia Thicimim、Aurelia Salia 及女儿 Barsimia Titia、孙女们与上述诸人共同立碑。
 
 **生平**：原籍 Carrhae（Carrhae）；任 ala Firma catafractaria（Osrhoeni 部队）decurio，并任 Hemesenorum 千人大队 magister；与妻 Aurelia Iulia 还愿。
 

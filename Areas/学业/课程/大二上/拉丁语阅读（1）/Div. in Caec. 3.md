@@ -8,7 +8,7 @@ tags:
   - course
   - language/latin
 ---
-[[拉丁语阅读(1) - 导航|返回导航]] | [[主页|返回主页]] | [[Divinatio in Caecilium|全文链接]] | [[Div. in Caec. 2|上一课]] 
+[[拉丁语阅读(1) - 导航|返回导航]] | [[主页|返回主页]] | [[Divinatio in Caecilium|全文链接]] | [[Div. in Caec. 2|上一课]] | [[Div. in Caec. 4|下一课]]  
 
 ---
 # Original Text 
@@ -19,6 +19,9 @@ venisse tempus **aiebant** non ==iam== ut commoda sua, sed ut vitam salutemque t
 
 # Translation 
 They said that the time had come now that I defend not their own interests, but the life and safety of the entire province; that now they themselves can not even have the gods in the shrines to whom they seek shelter, because C. Verres had taken away from temples the most sacred image; that what he had been able to inflict, namely the luxuries in shame, the cruelty in the begging people, the greed in robbery, the contempt in abusing, these things all of them (the Sicilians) had born for 3 years under this very one praetor; that they ask and demand that I do not disdain those kneeling down for help, who, with me being uninjured, is proper to be kneeling down begging for nobody. 
+
+他们说，时机已经到来，如今要我维护的已不是他们的利益，而是整个行省的生命与安全；他们在自己的城邦里，如今连可以投奔的神明都没有了，因为盖乌斯·维勒斯把最神圣的神像从最庄严的神庙中搬走了；淫逸在丑行中、残暴在刑罚中、贪婪在掠夺中、傲慢在侮辱中所能造成的一切，他们在这唯一一位总督治下的三年里全都忍受了；他们请求、恳求我，不要鄙弃这些乞求者——只要我安然无恙，他们本不该向任何人乞求。
+
 # Vocabulary 
 
 1. iam（时间副词）
