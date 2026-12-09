@@ -114,7 +114,7 @@ ILAlg I 2130 = LBIRNA 536 = AE 1919, 44 = EDCS-04000893
 铭文原文：Quintus Obstorius Quinti filius Palatina Honoratus veteranus **cohortis I urbanae** honestae missionis flamen perpetuus II vir quod ei ordo coloniae Madaurensium militanti decurionatum obtulisset quod que in eum honorem flamonii perpetui contulisset arcum et statuam inlatis rei publicae omnibus honorariis summis sua pecunia ex HS XL milibus fecit et ob dedicationem sportulas decurionibus et epulum curiis et gymnasium populo dedit
 铭文翻译：昆图斯·奥布斯托里乌斯·霍诺拉图斯（昆图斯之子，帕拉提纳部落），第一城市步兵队荣誉退役老兵，flamen perpetuus（终身祭司），II vir；因马道罗斯殖民地的 ordo 在他服役期间即授予他 decurionatus，又授予他终身祭司之职，他为这些荣誉自费 40,000 塞斯特斯建拱门与雕像，并在奉献礼上向 decuriones 发放礼金、宴请 curiae、向民众开放 gymnasium。
 
-IDR III/2, 113 = CBI 548 = AE 1933, 248 = EDCS-11200106
+==IDR III/2, 113 = CBI 548 = AE 1933, 248 = EDCS-11200106==
 时间：222年
 出土地：Sarmizegetusa（Dacia）
 铭文原文：Caio Iulio Cai filio Papiria Valerio veterano legionis XIII Geminae Severianae ex beneficiario consularis decurioni et II virali coloniae Sarmizegetusae metropolis Cai Iulii Valerianus beneficiarius consularis Carus frumentarius et decurio coloniae supra scriptae Fronto miles cohortis I praetoriae scriniarius praefectorum praetorio et decurio coloniae eiusdem Valeria et Carissima filii memoriae patris locus datus decreto decurionum
@@ -162,7 +162,7 @@ CIL IX 1617 = D 2117 (p 176) = CBI 865 = EDCS-12401123
 时间：146年
 出土地：Beneventum（Apulia et Calabria）
 铭文原文：Caius Luccius Cai filius Stellatina Sabinus Beneventi decurio vivus sibi et Ofilliae Paratae uxori et Luccio Verecundo fratri posteris que suis fecit militavit in cohorte I urbana adlatus tribunorum fuit secutor optio valetudinarii optio carcaris singularis beneficiarius tribuni a quaestionibus factus per Annium Verum praefectum urbis et tesserarius optio signifer fisci curator optio ab actis cornicularius tribuni beneficiarius Valeri Asiatici praefecto urbi missus ab Imperatore Hadriano Augusto Serviano III et Vibio Varo consulibus decessit XI Kalendas Maias Erucio Claro II consule in fronte pedes XX in agro pedes XX
-铭文翻译：盖乌斯·卢基乌斯·萨比努斯（盖乌斯之子，斯特拉提纳部落），贝内文图姆的 decurio，生前为自己、妻子奥菲莉娅·帕拉塔、兄弟卢基乌斯·维雷昆都斯及后裔立。他在第一城市步兵队服役，任护民官随员（adlatus tribunorum）、secutor、病院 optio、监狱 optio、singularis、护民官 beneficiarius、“审问”书记（a quaestionibus）；经城市长官安尼乌斯·维鲁斯任命为 tesserarius、optio、signifer、fisci curator、“政令”optio、护民官 cornicularius、城市长官瓦莱里乌斯·阿西亚提库斯的 beneficiarius；由哈德良皇帝于塞尔维亚努斯（第三次）与维比乌斯·瓦鲁斯任执政官之年（134）荣誉退役；卒于埃鲁基乌斯·克拉鲁斯（第二次）任执政官之年（146）5月1日前十一日（4月21日）。正面20尺，进深20尺。
+铭文翻译：盖乌斯·卢基乌斯·萨比努斯（盖乌斯之子，斯特拉提纳部落），贝内文图姆的 decurio，生前为自己、妻子奥菲莉娅·帕拉塔、兄弟卢基乌斯·维雷昆都斯及后裔立。他在第一城市步兵队服役，任护民官随员（adlatus tribunorum）、secutor、病院 optio、监狱 optio、singularis、护民官 beneficiarius、“审问”书记（a quaestionibus）；经城市长官安尼乌斯·维鲁斯任命为 tesserarius、optio、signifer、fisci curator、“政令”optio、护民官 cornicularius、城市长官瓦莱里乌斯·阿西亚提库斯的 beniuseficiar；由哈德良皇帝于塞尔维亚努斯（第三次）与维比乌斯·瓦鲁斯任执政官之年（134）荣誉退役；卒于埃鲁基乌斯·克拉鲁斯（第二次）任执政官之年（146）5月1日前十一日（4月21日）。正面20尺，进深20尺。
 
 Philippi 202 = CIPh-2-1, 85 = AE 1933, 87 = AE 1939, 187 = AE 2012, 1379 = EDCS-15800368
 时间：81年

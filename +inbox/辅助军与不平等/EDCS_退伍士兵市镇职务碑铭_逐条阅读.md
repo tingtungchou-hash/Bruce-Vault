@@ -828,7 +828,7 @@ Aelia SIN，享年 40 岁。Marcus Cocceius Alexander，退伍军人，曾任百
 
 **中文译文**
 
-献给太阳神 Ierhabol（Elagabal）。为诸奥古斯都的安康。Aurelius Laecanius Paulinus，第一温德利基人步兵队（cohors I Vindelicorum）退伍军人，曾任军械守卫（custos armorum），Sarmizegetusa 殖民城市议员，自愿还愿。
+献给太阳神 Ierhabol（Elagabal）。为诸奥古斯都的安康。Aurelius Laecanius Paulinus，第一温德利基人步兵队（cohors I Vindelicorum）退伍军人，曾任军械守卫（custos armorum），==Sarmizegetusa 殖民城市议员，自愿还愿==。
 
 **看点**
 
