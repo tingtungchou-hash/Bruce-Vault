@@ -90,7 +90,7 @@ CIL III 12587 = IDR III/2, 369 = AE 1982, 830 = EDCS-29100078
 铭文原文：Dis Manibus Publius Aelius Theimes veteranus ex centurione cohortis I Vindelicorum et II viralis coloniae Dacicae Sarmizegetusae vixit annos LXXXVIII et Publius Aelius Bericio vixit annos XV et Publius Aelius Zabdibol vixit annos XI et Aelia Phamenis vixit annos
 铭文翻译：献给亡灵：普布利乌斯·埃利乌斯·泰梅斯，第一温德利基人队前 centurio 的退役者，达契亚·萨尔米泽杰图萨殖民地的 II vir（双职官），享年88岁；普布利乌斯·埃利乌斯·贝里基奥，享年15岁；普布利乌斯·埃利乌斯·扎布迪博尔，享年11岁；埃利娅·法梅尼斯……
 
-IDR III/1, 137 = GeA 391 = AE 1977, 697 = EDCS-11200448
+==IDR III/1, 137 = GeA 391 = AE 1977, 697 = EDCS-11200448==
 时间：211年
 出土地：Tibiscum / Jupa（Dacia）
 铭文原文：Deo Soli Ierhaboli pro salute ddominorum nnostrorum Auggustorum Aurelius Laecanius Paulinus veteranus ex custode armorum cohortis I Vindelicorum et decurio coloniae Sarmizegetusae votum libens solvit
@@ -155,7 +155,7 @@ CIL III 1179 = IDR III/5, 472 = EDCS-15800468
 CIL IX 1609 = IDRE I 108 = EDCS-12401115
 时间：250年
 出土地：Beneventum（Apulia et Calabria）
-铭文原文：filius Ulpia Florus Sarmizegethusa miles factus in legione III Gemina Pia Fideli Severo et Victorino consulibus translatus in cohortem praetoriam Antonino II consule factus principalis in cohorte supra scripta Pompeiano et Avito consulibus promotus tesserarius cohortis supra scriptae Antonino IIII et Balbino consulibus factus optio in cohorte supra scripta Messalla et Sabino consulibus factus signifer Laeto et Ceriale consulibus factus custos ab Imperatore Antonino aedis sacrae Praesente et Extricato consulibus factus centurio legionis XXII Primigeniae Piae Fidelis Moguntiaci Antonino et Oclatinio Advento consulibus translatus a Gordiano Imperatore Pio et Pontiano consulibus factus in cohorte III praetoria Sabino et Venussto consulibus factus
+铭文原文：filius Ulpia Florus Sarmizegethusa miles factus in ==legione III Gemina Pia Fideli== Severo et Victorino consulibus translatus in cohortem praetoriam Antonino II consule factus principalis in cohorte supra scripta Pompeiano et Avito consulibus promotus tesserarius cohortis supra scriptae Antonino IIII et Balbino consulibus factus optio in cohorte supra scripta Messalla et Sabino consulibus factus signifer Laeto et Ceriale consulibus factus custos ab Imperatore Antonino aedis sacrae Praesente et Extricato consulibus factus centurio legionis XXII Primigeniae Piae Fidelis Moguntiaci Antonino et Oclatinio Advento consulibus translatus a Gordiano Imperatore Pio et Pontiano consulibus factus in cohorte III praetoria Sabino et Venussto consulibus factus
 铭文翻译：（……之子，乌尔皮亚部落，弗洛鲁斯，萨尔米泽杰图萨人；原文首句残缺）：在塞维鲁与维克托里努斯任执政官之年（200）入伍于第三双子·庇乌斯·菲利克斯军团；在安东尼努斯（第二次）任执政官之年（205）转入禁卫步兵队；在庞培亚努斯与阿维图斯任执政官之年（209）任该队 principalis；在安东尼努斯（第四次）与巴尔比努斯任执政官之年（213）升 tesserarius；在梅萨拉与萨比努斯任执政官之年（214）任 optio；在莱图斯与凯里亚利斯任执政官之年（215）任 signifer；在普雷森斯与埃克斯特里卡图斯任执政官之年（217）受安东尼努斯皇帝任命为圣所 custos；在安东尼努斯与奥克拉提尼乌斯·阿德文图斯任执政官之年（218）任第二十二原始·庇乌斯·菲利克斯军团 centurio（驻莫贡提亚库姆）；在戈尔迪安皇帝·庇乌斯与蓬提亚努斯任执政官之年（238）由戈尔迪安调任第三禁卫步兵队；在萨比努斯与维努斯图斯任执政官之年（240）……
 
 CIL IX 1617 = D 2117 (p 176) = CBI 865 = EDCS-12401123
