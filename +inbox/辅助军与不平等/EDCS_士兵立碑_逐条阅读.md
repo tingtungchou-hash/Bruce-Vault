@@ -424,7 +424,7 @@ C. Vibius Pudens，原籍 Arretium，第七克劳狄忠信军团百夫长，为�
 
 **备注**：百夫长为妻立碑，强调军团身份与原籍；是“军团精英”的标准样本。
 
-### L03 · EDCS-28400166 · L. Fadienus Fuscus
+### ==L03 · EDCS-28400166 · L. Fadienus Fuscus==
 
 - **行省/地点**：Dalmatia / Zadar / Iader
 - **年代/类型**：-30-9 / tituli sepulcrales

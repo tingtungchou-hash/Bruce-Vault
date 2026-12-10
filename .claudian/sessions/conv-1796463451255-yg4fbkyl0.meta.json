@@ -4,8 +4,8 @@
   "title": "Explain what 嫌隙 refers to in context",
   "titleGenerationStatus": "success",
   "createdAt": 1796463451255,
-  "updatedAt": 1796792593720,
-  "lastResponseAt": 1796792593720,
+  "updatedAt": 1796886760755,
+  "lastResponseAt": 1796886760755,
   "sessionId": "fa5c1648-bd05-4cca-8a18-fca7ec50c177",
   "selectedModel": "haiku",
   "providerState": {
@@ -14,12 +14,12 @@
   "currentNote": "+inbox/辅助军与不平等/03_普鲁塔克_格拉古兄弟传_对照.md",
   "usage": {
     "model": "haiku",
-    "inputTokens": 402,
+    "inputTokens": 569,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 140800,
+    "cacheReadInputTokens": 196992,
     "contextWindow": 200000,
     "contextWindowIsAuthoritative": true,
-    "contextTokens": 141202,
-    "percentage": 71
+    "contextTokens": 197561,
+    "percentage": 99
   }
 }
