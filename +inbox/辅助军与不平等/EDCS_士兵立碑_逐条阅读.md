@@ -114,7 +114,7 @@
 
 **备注**：退伍后仍以 decurio 身份标榜地位；家族墓碑中同时纪念三名亡故家属。
 
-### A03 · EDCS-14500842 · L. Naevius Proculus
+### ==A03 · EDCS-14500842 · L. Naevius Proculus==
 
 - **行省/地点**：Noricum / Neuhaus / Iuvavum
 - **年代/类型**：101-200 / tituli sepulcrales
@@ -136,7 +136,7 @@ L. Naevius Proculus，Lucius 之子，Asturum 辅助步兵队百夫长，享年�
 
 **备注**：年轻百夫长；碑文以释放奴为纪念对象，显示其家庭/依附关系。
 
-### A04 · EDCS-09300574 · M. Aurelius Paetus
+### ==A04 · EDCS-09300574 · M. Aurelius Paetus==
 
 - **行省/地点**：Numidia / Baali
 - **年代/类型**：未详 / tituli sepulcrales
@@ -224,7 +224,7 @@ Marcus Aurelius Paetus，享年四十六岁，服役二十五年；他是翼队�
 
 **备注**：东方出身（Carrhae）的辅助军军官；还愿碑而非墓碑，显示其宗教—社会网络。
 
-### A08 · EDCS-09900597 · Germanius Valens
+### ==A08 · EDCS-09900597 · Germanius Valens==
 
 - **行省/地点**：Pannonia inferior / Dunaujvaros / Dunapentele / Intercisa
 - **年代/类型**：201-250 / tituli sepulcrales
@@ -334,7 +334,7 @@ Marcus Aurelius Paetus，享年四十六岁，服役二十五年；他是翼队�
 
 **备注**：文本残缺但队名、军阶、家庭关系清楚；适合作为 decurio 家庭墓碑样本。
 
-### A13 · EDCS-01401134 · Crispinus
+### ==A13 · EDCS-01401134 · Crispinus==
 
 - **行省/地点**：Venetia et Histria / Regio X / Aquileia
 - **年代/类型**：51-75 / tituli sepulcrales
@@ -864,7 +864,7 @@ L. Valerius Tertius，第十五阿波罗军团士兵，享年三十四岁，服�
 
 **备注**：父子两代同军团同年限，是“军人家庭再生产”的典型。
 
-### L23 · EDCS-14900171 · M. Petronius Fortunatus
+### ==L23 · EDCS-14900171 · M. Petronius Fortunatus==
 
 - **行省/地点**：Africa proconsularis / Kasserine / El-Qasrain / Al-Qasrain / Al-Qasrayn / Gasrin / Gassrin / Cillium
 - **年代/类型**：未详 / tituli sepulcrales
@@ -954,7 +954,7 @@ M. Petronius Fortunatus 服役四年后任 librarius（文书），又任 tesser
 
 **备注**：cohors I Lepidiana equitata civium Romanorum，百人队 Ponticus 麾下；妻子 Calpurnia Leda 立碑。
 
-### S04 · EDCS-23200207 · Datus Felicis
+### ==S04 · EDCS-23200207 · Datus Felicis==
 
 - **行省/地点**：Mauretania Caesariensis / Sour Djouab / Rapidi, Ruines de / Souagui / Rapidum
 - **年代/类型**：未详 / tituli sepulcrales
