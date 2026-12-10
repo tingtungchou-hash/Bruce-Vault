@@ -2688,7 +2688,7 @@ C. Iulius Getulus，退伍军人，因获赠项圈（torques）与臂环（armil
 ---
 
 <a id="s22"></a>
-### S22 · EDCS-27601587 · L. Praecilius Clemens Iulianus
+### ==S22 · EDCS-27601587 · L. Praecilius Clemens Iulianus==
 
 **Dalmatia · Solin / Salona**  
 年代：41-41　|　类型：tituli honorarii　|　置信度：high　|　立碑人：否
@@ -2774,7 +2774,7 @@ M. Uttedius Sallubianus 与 C. Petilius Amandus，Iguvium 人，第十四双子�
 ---
 
 <a id="s24"></a>
-### S24 · EDCS-28300058 · Sex. Iulius Silvanus
+### ==S24 · EDCS-28300058 · Sex. Iulius Silvanus==
 
 **Dalmatia · Citluk / Aequum**  
 年代：42-100　|　类型：tituli sepulcrales　|　置信度：high　|　立碑人：否
@@ -2817,7 +2817,7 @@ Sex. Iulius Silvanus，Sextus 之子，Aniensis 部落，Forum Iulii 人，曾�
 ---
 
 <a id="s25"></a>
-### S25 · EDCS-11301436 · Ti. Bassus
+### ==S25 · EDCS-11301436 · Ti. Bassus==
 
 **Moesia inferior · Swischtow / Svishtov / Svistov / Staklen / Novae**  
 年代：101-130　|　类型：tituli sepulcrales　|　置信度：high　|　立碑人：否
@@ -2855,7 +2855,7 @@ Sex. Iulius Silvanus，Sextus 之子，Aniensis 部落，Forum Iulii 人，曾�
 ---
 
 <a id="s26"></a>
-### S26 · EDCS-27800480 · M. Ulpius Marcianus
+### ==S26 · EDCS-27800480 · M. Ulpius Marcianus==
 
 **Moesia inferior · Balta Iglita / Troesmis**  
 年代：151-250　|　类型：tituli honorarii　|　置信度：high　|　立碑人：否
@@ -2896,7 +2896,7 @@ Sex. Iulius Silvanus，Sextus 之子，Aniensis 部落，Forum Iulii 人，曾�
 ---
 
 <a id="s27"></a>
-### S27 · EDCS-27800957 · C. Egnatius Valens
+### ==S27 · EDCS-27800957 · C. Egnatius Valens==
 
 **Moesia inferior · Balta Iglita / Troesmis**  
 年代：101-200　|　类型：tituli sepulcrales　|　置信度：high　|　立碑人：否
@@ -2970,7 +2970,7 @@ C. Egnatius Valens，Gaius 之子，Fabia 部落，Ancyra 人，退伍军人、T
 ---
 
 <a id="s29"></a>
-### S29 · EDCS-11201279 · L. Marcianus
+### ==S29 · EDCS-11201279 · L. Marcianus==
 
 **Moesia superior · Radishani / Radisani / Scupi**  
 年代：151-170　|　类型：tituli sepulcrales　|　置信度：high　|　立碑人：否
@@ -3013,7 +3013,7 @@ L. Marcianus，……，Salona 人，第七克劳狄忠诚军团退伍军人，�
 ---
 
 <a id="s30"></a>
-### S30 · EDCS-15900091 · C. Valerius Firmus
+### ==S30 · EDCS-15900091 · C. Valerius Firmus==
 
 **Moesia superior · Archar / Arcar / Ratiaria**  
 年代：101-150　|　类型：tituli sepulcrales　|　置信度：high　|　立碑人：否
@@ -3056,7 +3056,7 @@ L. Marcianus，……，Salona 人，第七克劳狄忠诚军团退伍军人，�
 ---
 
 <a id="s31"></a>
-### S31 · EDCS-29100123 · M. Valerius Speratus
+### ==S31 · EDCS-29100123 · M. Valerius Speratus==
 
 **Moesia superior · Kostolac / Kostolatz / Viminacium**  
 年代：193-235　|　类型：tituli sepulcrales　|　置信度：high　|　立碑人：否
@@ -3335,7 +3335,7 @@ C. Cominius Secundus，Gaius 之子，Publilia 部落，第五禁卫步兵队退
 ---
 
 <a id="s38"></a>
-### S38 · EDCS-21300958 · L. Veratius Afer
+### ==S38 · EDCS-21300958 · L. Veratius Afer==
 
 **Latium et Campania / Regio I · Anzio / Antium**  
 年代：61-200　|　类型：tituli sepulcrales　|　置信度：high　|　立碑人：否

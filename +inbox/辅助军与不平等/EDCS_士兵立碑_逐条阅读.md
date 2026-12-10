@@ -888,7 +888,7 @@ M. Petronius Fortunatus 服役四年后任 librarius（文书），又任 tesser
 
 ## 第三部分 他人立碑的补充（6 条）
 
-### S01 · EDCS-23100357 · Iulius Musicus
+### ==S01 · EDCS-23100357 · Iulius Musicus==
 
 - **行省/地点**：Numidia / Zraia / Zarai
 - **年代/类型**：未详 / tituli sepulcrales
