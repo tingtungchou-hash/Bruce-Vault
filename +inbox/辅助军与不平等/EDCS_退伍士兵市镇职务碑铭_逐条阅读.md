@@ -2358,7 +2358,7 @@ Aurelius Faustus，Tibiscum 自治市议员、退伍军人，享年 46 岁；其
 
 <a id="s14"></a>
 ### S14 · EDCS-29100078 · P. Aelius Theimes
-
+![[Pasted image 20261211201656.png]]
 **Dacia · Sarmizegetusa / Sarmizegethusa / Burgort / Varhely**  
 年代：151-200　|　类型：tituli sepulcrales　|　置信度：high　|　立碑人：否
 
