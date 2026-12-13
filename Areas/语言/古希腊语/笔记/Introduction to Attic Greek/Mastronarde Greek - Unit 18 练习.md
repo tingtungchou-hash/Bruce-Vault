@@ -5,7 +5,7 @@ language: "古希腊语"
 tags: [language/greek]
 ---
 
-[[Mastronarde Greek - D. J. Mastronarde|返回导航]] | [[主页|返回主页]] | [[Mastronarde Greek - Unit 17 练习|上一篇练习]] | [[Introduction to Attic Greek Answer Key (2nd edition) (Donald J. Mastronarde) (z-library.sk, 1lib.sk, z-lib.sk).pdf|答案]]
+[[Mastronarde Greek - D. J. Mastronarde|返回导航]] | [[主页|返回主页]] | [[Mastronarde Greek - Unit 17 练习|上一篇练习]] | [[Mastronarde Greek - Unit 19 练习|下一篇练习]] | [[Introduction to Attic Greek Answer Key (2nd edition) (Donald J. Mastronarde) (z-library.sk, 1lib.sk, z-lib.sk).pdf|答案]]
 
 ---
 

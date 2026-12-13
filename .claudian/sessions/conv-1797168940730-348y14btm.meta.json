@@ -1,0 +1,25 @@
+{
+  "id": "conv-1797168940730-348y14btm",
+  "providerId": "claude",
+  "title": "整理文档格式",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797168940730,
+  "updatedAt": 1797169013128,
+  "lastResponseAt": 1797169013128,
+  "sessionId": "9fbe3498-7407-4edc-9c90-b5760144f2c1",
+  "selectedModel": "haiku",
+  "providerState": {
+    "providerSessionId": "9fbe3498-7407-4edc-9c90-b5760144f2c1"
+  },
+  "currentNote": "Areas/语言/古希腊语/笔记/Introduction to Attic Greek/Mastronarde Greek - Unit 19 练习.md",
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 183,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 49920,
+    "contextWindow": 200000,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 50103,
+    "percentage": 25
+  }
+}

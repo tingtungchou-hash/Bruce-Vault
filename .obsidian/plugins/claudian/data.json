@@ -2,16 +2,12 @@
   "tabManagerState": {
     "openTabs": [
       {
-        "tabId": "tab-1796302953530-u0cty15",
-        "conversationId": "conv-1796302972445-4pd45summ"
-      },
-      {
-        "tabId": "tab-1796463441675-326amv6",
-        "conversationId": "conv-1796463451255-yg4fbkyl0"
-      },
-      {
         "tabId": "tab-1796886648761-bxg34vm",
         "conversationId": "conv-1796886656615-ruu77vjsa"
+      },
+      {
+        "tabId": "tab-1797168935686-sgy1mrz",
+        "conversationId": "conv-1797168940730-348y14btm"
       }
     ],
     "activeTabId": "tab-1796886648761-bxg34vm"
