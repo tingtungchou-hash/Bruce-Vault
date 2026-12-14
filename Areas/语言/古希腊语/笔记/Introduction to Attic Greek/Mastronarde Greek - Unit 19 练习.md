@@ -102,7 +102,9 @@ tags: [language/greek]
 ## II. Render into Greek.
 
 1. to provide (aor.)
-2. we fell
+	1. παρασχεῖν 
+2. we fell 
+	1. ἐπέσομεν 
 3. to bear (aor.)
 4. we fled
 5. you (sing.) saw
@@ -146,14 +148,16 @@ tags: [language/greek]
 	1. the ones near the sea fare well otherwise, but they suffered from some enemies who always plunder their land.  
 
 2. ὁ Κέφαλος καὶ οἱ παῖδες ἔτη τριάκοντα [“thirty”] ἐκεῖ ᾤκησαν καὶ δίκην οὔτε ἐδικάσαντό ποτε οὔτε ἔφυγον· οὔτε γὰρ ἐκεῖνοι τοὺς ἄλλους κακὰ ἐποίησαν οὔτε οἱ ἄλλοι ἐκείνους ἠδίκησαν. ἐπεὶ δ’ οὗτοι οἱ πονηροὶ τὴν ἀρχὴν εἷλον, τὸν μὲν Πολέμαρχον διὰ τὰ χρήματα ἀπέκτειναν, ὁ δὲ Λυσίας χαλεπῶς τὴν χώραν ἔλιπεν. ἀλλὰ τέλος οἱ τῆς δημοκρατίας σύμμαχοι ἐκράτησαν καὶ ἐκεῖνος τῶν ἀνοσίων κατηγόρησε· δεινὸς γὰρ ἦν λέγειν. 
-	1. Kephalos and his children for thirty years here and were neither ever wronged in terms of justice nor fled. because neither did they ever wrong others nor did others wrong them. when 
+	1. Kephalos and his children for thirty years here and were neither ever wronged in terms of justice nor fled. because neither did they ever wrong others nor did others wrong them. when these base men seized the rule, however, they killed Polemarchos by the means of money, while Lysias shamefully took the country. But the allies of the democracy was strong in the end, and this man accused the impious, because he was skillful at speaking. 
 
-3. πρὸς τὸν στρατηγὸν ἦλθεν ὁ ἄγγελος καὶ εἶπεν· “εἶδον τοὺς πολεμίους πρὸς ταῖς ἑπτὰ πύλαις [“gates”]. τίς ἐν ἑκάστῃ τῇ πύλῃ ὑπὲρ τῶν πολιτῶν μαχεῖται; τίσι θεοῖς κελεύσω τὰς μητέρας εὔχεσθαι; πῶς νίκη γενήσεται; τί χρὴ ποιεῖν;” ὁ δ’ εἶπεν· “οὐ δεῖ φοβεῖσθαι· σοφῶς γὰρ τοὺς στρατιώτας περὶ τὰ τείχη ἔταξα.”
+3. πρὸς τὸν στρατηγὸν ἦλθεν ὁ ἄγγελος καὶ εἶπεν· “εἶδον τοὺς πολεμίους πρὸς ταῖς ἑπτὰ πύλαις [“gates”]. τίς ἐν ἑκάστῃ τῇ πύλῃ ὑπὲρ τῶν πολιτῶν μαχεῖται; τίσι θεοῖς κελεύσω τὰς μητέρας εὔχεσθαι; πῶς νίκη γενήσεται; τί χρὴ ποιεῖν;” ὁ δ’ εἶπεν· “οὐ δεῖ φοβεῖσθαι· σοφῶς γὰρ τοὺς στρατιώτας περὶ τὰ τείχη ἔταξα.” 
+	1. towards the general went the messenger and he said, "I saw the enemies near the 8 gates. who will fight in each wing of the gate in defence of the citizens? to what gods will I urge the mothers pray? how will victory come into being? what is necessary that one does?" he then said, "you shall not fear, because I arranged wisely the soldiers around the wall." 
 
-4. ἐπειδὴ οἱ ναῦται τὰς τῆς στρατιᾶς συμφορὰς ἤγγειλαν, αἵ τε μητέρες καὶ οἱ γέροντες ἐδέοντο αὐτῶν τὸ ὄνομα εἰπεῖν ἑκάστου τῶν στρατιωτῶν οἳ ἐν τῇ μάχῃ ἔπεσον.
+4. ἐπειδὴ οἱ ναῦται τὰς τῆς στρατιᾶς συμφορὰς ἤγγειλαν, αἵ τε μητέρες καὶ οἱ γέροντες ἐδέοντο αὐτῶν τὸ ὄνομα εἰπεῖν ἑκάστου τῶν στρατιωτῶν οἳ ἐν τῇ μάχῃ ἔπεσον. 
+	1. when the sailors reported the misfortunes of the army, both the mothers and the old people wanted that they say the name of each one of the soldiers who fell on the land. 
 
 5. βουλεύεσθε καλῶς καὶ τοῦτον ἕλεσθε ἡγεμόνα τοῦ δήμου· πολλάκις γὰρ οἱ πρότεροι πολῖται αὐτὸν ἐπῄνουν. 
-	1. plan nicely and take this guide of the people, because the former citizens often praised him. 
+	1. plan nicely and choose this guide of the people, because the former citizens often praised him. 
 
 6. ἡ τῶν δικαστῶν ἀρετὴ τότε φανερὰ ἐγένετο· οὐ γὰρ τὰ χρήματα τῷ πλουσίῳ ἐπέτρεψαν, ἀλλὰ αὐτοῖς τοῖς παισὶν παρέσχον. 
 	1. virtue of jurymen sometimes became manifest, because they entrusted money not to the wealthy men, but supplied to the children themselves. 
