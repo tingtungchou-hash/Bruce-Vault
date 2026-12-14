@@ -104,21 +104,35 @@ tags: [language/greek]
 1. to provide (aor.)
 	1. παρασχεῖν 
 2. we fell 
-	1. ἐπέσομεν 
-3. to bear (aor.)
-4. we fled
-5. you (sing.) saw
-6. they led astray
-7. they were leading astray
-8. to acquire (aor. of to have)
-9. they announce
-10. about to hope
-11. she said
+	1. ἐπέσομεν
+3. to bear (aor.) 
+	1. ἐνέγκειν
+4. we fled 
+	1. ἐφέγομεν
+5. you (sing.) saw 
+	1. εἶδες  
+6. they led astray 
+	1. παρήγαγνον
+7. they were leading astray 
+	1. παρῆγον
+8. to acquire (aor. of to have) 
+	1. σχεῖν 
+9. they announce 
+	1. ἀγγέλλουσι 
+10. about to hope 
+	1. ἐλπιεῖν 
+11. she said 
+	1. ἔλεξε
 12. you (pl.) became
-13. summon (aor., pl.)
-14. we arrived
-15. we deliberated
+	1. ἐγένεσθε 
+13. summon (aor., pl.) 
+	1. καλέσατε
+14. we arrived 
+	1. ἀφικόμεθα 
+15. we deliberated 
+	1. ἐβουλευσάμεθα 
 16. she will hear
+	1. ἀκούσεται
 17. to prevent (aor.)
 18. they participated in a lawsuit
 19. about to kill
