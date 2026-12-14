@@ -43,60 +43,61 @@ tags: [language/greek]
 	1. μένω pres inf act 
 15. παρεκελεύσω
 	1. παρακελεύομαι aor ind 2 sing mid 
+	2. 
 16. ἐπαίνεσον
-	1. ἐπαίνω 
+	1. ἐπαίνω oar imp 2 sing act 
 17. ἐμάχου 
-	1. μάχομαι 
+	1. μάχομαι impf ind ~~2 pl~~ ***2 sing*** mid  
 18. ἀποσχήσω 
-	1. ἀπέχω 
+	1. ἀπέχω fut ind 1 sing act
 19. παρασχεῖν 
-	1. παρέχω 
+	1. παρέχω ~~fut inf act~~ ***aor inf act*** 
 20. ἐγένετο 
-	1. γίγνομαι 
+	1. γίγνομαι oar ind 3 sing mid 
 21. ἐκρύψατε
-	1. κρύπτω 
+	1. κρύπτω ~~oar imp~~ ***aor ind*** 2 pl act 
 22. διήνεγκον
-	1. διαφέρω 
+	1. διαφέρω oar ind 1 sing or 3 pl act 
 23. εἵλομεν 
-	1. αἱρέω 
+	1. αἱρέω oar ind 1 pl act 
 24. γυμνάσω 
-	1. γυμνάζω 
+	1. γυμνάζω fut ind 1 sing act 
 25. ἐγυμνάσω 
-	1. γυμνάζω 
+	1. γυμνάζω aor ind ~~2 pl~~ ***2 sing*** mid 
 26. εὔξασθε
-	1. εὔχομαι 
+	1. εὔχομαι aor imp 2 pl mid 
 27. ἦλθεν 
-	1. ἔρχομαι 
+	1. ἔρχομαι aor ind 3 sing act 
 28. μαχέσασθαι
-	1. μάχομαι 
+	1. μάχομαι aor inf mid 
 29. ἐπύθου
-	1. πυνθάνομαι 
+	1. πυνθάνομαι aor ind ~~2 pl~~ ***2 sing*** mid 
 30. πυθοῦ 
-	1. πυνθάνομαι 
+	1. πυνθάνομαι aor imp ~~2 pl~~ ***2 sing*** mid 
 31. εἰπέ
-	1. εἰπ- 
+	1. εἰπ- aor imp act 
 32. ἠλπίσατε
-	1. ἐλπίζω 
+	1. ἐλπίζω aor ind 2 pl act 
 33. εἰπεῖν
-	1. εἰπ- 
+	1. εἰπ- aor inf act  
 34. ἦμεν
-	1. εἰμί 
+	1. εἰμί impf ind ~~3 sing~~ ***1 pl*** act 
 35. ἐφυλάξαντο
-	1. φυλάττω 
+	1. φυλάττω aor ind 3 pl mid 
 36. ἤρξαμεν 
-	1. ἄρχω 
+	1. ἄρχω aor ind 1 pl act 
 37. παρέσχον 
-	1. παρέχω 
+	1. παρέχω aor ind 1 sing or 3 pl act 
 38. ηὕρομεν 
-	1. εὑρίσκω 
+	1. εὑρίσκω aor ind 1 pl act 
 39. ἐσπείσαντο 
-	1. σπένδω 
+	1. σπένδω aor ind 3 pl mid 
 40. ζητῆσαι 
-	1. ζητέω 
+	1. ζητέω aor inf act 
 41. ἀπέθανε 
-	1. ἀποθνῄσκω 
+	1. ἀποθνῄσκω aor ind 3 sing act 
 42. μαθεῖν 
-	1. μανθάνομαι 
+	1. ~~μανθάνομαι aor ind act~~ ***μανθάνω aor inf act*** 
 
 ## II. Render into Greek.
 
@@ -152,6 +153,7 @@ tags: [language/greek]
 4. ἐπειδὴ οἱ ναῦται τὰς τῆς στρατιᾶς συμφορὰς ἤγγειλαν, αἵ τε μητέρες καὶ οἱ γέροντες ἐδέοντο αὐτῶν τὸ ὄνομα εἰπεῖν ἑκάστου τῶν στρατιωτῶν οἳ ἐν τῇ μάχῃ ἔπεσον.
 
 5. βουλεύεσθε καλῶς καὶ τοῦτον ἕλεσθε ἡγεμόνα τοῦ δήμου· πολλάκις γὰρ οἱ πρότεροι πολῖται αὐτὸν ἐπῄνουν. 
+	1. plan nicely and take this guide of the people, because the former citizens often praised him. 
 
 6. ἡ τῶν δικαστῶν ἀρετὴ τότε φανερὰ ἐγένετο· οὐ γὰρ τὰ χρήματα τῷ πλουσίῳ ἐπέτρεψαν, ἀλλὰ αὐτοῖς τοῖς παισὶν παρέσχον. 
 	1. virtue of jurymen sometimes became manifest, because they entrusted money not to the wealthy men, but supplied to the children themselves. 
