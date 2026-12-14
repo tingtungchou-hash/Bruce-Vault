@@ -4,8 +4,8 @@
   "title": "Create blank Obsidian note",
   "titleGenerationStatus": "success",
   "createdAt": 1796886656618,
-  "updatedAt": 1797226157056,
-  "lastResponseAt": 1797226157056,
+  "updatedAt": 1797230122117,
+  "lastResponseAt": 1797230122117,
   "sessionId": "3ba152d6-146c-4a09-ba28-e66d7c2235d8",
   "selectedModel": "haiku",
   "providerState": {
@@ -14,12 +14,12 @@
   "currentNote": "Areas/学业/课程/大二上/中国近代史/中国近代史-导航.md",
   "usage": {
     "model": "haiku",
-    "inputTokens": 591,
+    "inputTokens": 211,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 134400,
+    "cacheReadInputTokens": 153728,
     "contextWindow": 200000,
     "contextWindowIsAuthoritative": true,
-    "contextTokens": 134991,
-    "percentage": 67
+    "contextTokens": 153939,
+    "percentage": 77
   }
 }

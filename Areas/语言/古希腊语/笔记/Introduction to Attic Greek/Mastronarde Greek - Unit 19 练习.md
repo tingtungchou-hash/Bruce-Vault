@@ -106,13 +106,13 @@ tags: [language/greek]
 2. we fell 
 	1. ἐπέσομεν
 3. to bear (aor.) 
-	1. ἐνέγκειν
+	1. ~~ἐνέγκειν~~ ***ἐνεγκεῖν***
 4. we fled 
-	1. ἐφέγομεν
+	1. ~~ἐφέγομεν~~ ***ἐφύγομεν***
 5. you (sing.) saw 
 	1. εἶδες  
 6. they led astray 
-	1. παρήγαγνον
+	1. ~~παρήγαγνον~~ ***παρήγαγον***
 7. they were leading astray 
 	1. παρῆγον
 8. to acquire (aor. of to have) 
@@ -122,7 +122,7 @@ tags: [language/greek]
 10. about to hope 
 	1. ἐλπιεῖν 
 11. she said 
-	1. ἔλεξε
+	1. ~~ἔλεξε~~ ***εῖπεν***
 12. you (pl.) became
 	1. ἐγένεσθε 
 13. summon (aor., pl.) 

@@ -2401,7 +2401,150 @@ Aurelius Faustus，Tibiscum 自治市议员、退伍军人，享年 46 岁；其
 - 收入理由：铭文提及退伍者市镇职务；立碑人不是他本人（或无法确认），仅列此备查。
 
 ---
+附录一 本文所引碑铭材料及翻译
 
+CIL-03, 07896 = IDR-03, 02, 00152 = IDR-03, 02, 00157 = FMFS-00007 = CERom-36, 01904 = ZPE-223, 281 = LERE-2024, p 151 = AE-2022, 00968
+
+Aesc(ulapio) et Hygiae  
+P(ublius) Ael(ius) Theimes
+
+献给埃斯库（拉庇乌斯）与许癸厄亚
+
+普（布利乌斯）埃（利乌斯）忒摩斯
+
+---
+
+CIL-03, 07954 = D-04341 = IDR-03, 02, 00018 = AE-1960, +00371 = AE-1968, +00445 = CERom-36, 01904 = ZPE-223, 282 = LERE-2024, p 148 = AE-2022, 00968
+
+Di{i}s Patriis  
+Malagbel et Bebellaha  
+mon et Benefal et Mana  
+vat P(ublius) Ael(ius) Theimes IIviral(is)  
+col(oniae) templum fecit solo et  
+i<m=N>pendio suo pro se suisq(ue)  
+omnibus ob pietate(m) ipsorum  
+circa se iussus ab ipsis fecit  
+et culinam subiunxit
+
+献给先父诸神
+
+马拉格贝尔、贝贝拉哈蒙
+
+贝内法尔、马纳瓦特
+
+普布利乌斯·埃利乌斯·泰梅斯，殖民地
+
+双人委员级元老，从地基开始自费
+
+为自己及所有家人修建了这座神庙
+
+因诸神对他本人的恩泽
+
+他遵从他们的命令完成了此事
+
+并增建了一座伙房
+
+---
+
+CIL-03, 12587 = IDR-03, 02, 00369 = AE-1982, 00830 = CERom-36, 01904 = ZPE-223, 280 = LERE-2024, p 152 = AE-2022, 00968
+
+D(is) M(anibus)  
+P(ublius) Ael(ius) Theim[es]  
+[v]et(eranus) ex |(centurione) co[h(ortis) I]  
+Vindel(icorum) et  
+IIvir[al(is)] col(oniae) Da[c(icae)]  
+Sarm[iz(egetusae)] vixit  
+ann(os) LXXXVIII  
+et P(ublius) Ael(ius) Bericio  
+vixit ann(os) XV  
+et P(ublius) Ael(ius) Zabdibol  
+vix(it) ann(os) XI et  
+A[el]ia Phame[nis(?)]  
+[vixit] an[n(os)
+
+献给亡灵
+
+普布利乌斯·埃利乌斯·泰梅斯
+
+第一温德利基人步兵队（cohors I Vindelicorum）退役百夫长
+
+及达契亚殖民地萨尔米泽杰图萨双人委员级元老
+
+享年八十八岁
+
+以及普布利乌斯·埃利乌斯·贝里基奥，享年十五岁
+
+以及普布利乌斯·埃利乌斯·扎布迪博尔，享年十一岁
+
+以及埃利娅·法梅尼斯，享年……
+
+---
+
+AMP-2015, 224,16 = AE-2015, 01154 = EpRom, 2015_34_008
+
+D(is) [M(anibus)]  
+Ael(ius?) B[3 vix(it)]  
+an(nos) XX[3]  
+T(h)eimes [3]  
+tata C[3]  
+vix(it) a[n(nos) 3]  
+Bas[3 coh(ortis) VI(?) Th]  
+ra[cum(?) 3]  
+b(ene) [m(erentibus) p(osuit?)]
+
+献给亡灵
+
+埃利乌斯（或埃利娅）布……，享年……
+
+享年二十岁
+
+忒摩斯[……]，[杜比？]塔塔（[Dubi?]tata）C[……]，享年[……]岁。巴苏斯（Bassus？）[……]，[第六？]色雷斯人步兵队（cohors VI Thracum？）[……]，他/他们为这些值得尊敬的人（bene merentibus）设立了[此碑]。
+
+---
+
+IDR-03, 02, 00476 = ZPE-223, 277 = LERE-2024, p 155 = AE-2022, 00968
+
+[P(ublius) Ael(ius) T]heimes IIviralis col(oniae)
+
+[3] murum campi [dir]u
+
+[tum a]b incursu bar[barorum]
+
+[et 3]s a solo [3]
+
+[3 cu]m aditibu[s refecit(?)]
+
+[et area]m(?) stra[vit 3]
+
+普布利乌斯·埃利乌斯·泰梅斯，殖民地双人委员级元老
+
+将因蛮族入侵而被摧毁的
+
+校场之墙，连同其入口
+
+从地基开始彻底重建
+
+并铺设了地面
+
+---
+CIL-03, 01472 = IDR-03, 02, 00370 = CERom-36, 01904 = ZPE-223, 280 = LERE-2024, p 153 = AE-2022, 00968
+
+D(is) M(anibus)  
+P(ublio) Ael(io) P(ubli) fil(io) [P]a[p(iria)] Theimeti ve[t(erano)]  
+et IIvirali col(oniae) Sarm(izegetusae) [vix(it) an(nos)]  
+LXXXVIIII et Aeliae [3]  
+vix(it) an(nos) LXXI et P(ublius?) [3]  
+leg(ionis) XX Victric(is) [3]  
+P(ublius) Ael(ius) Senec(io) gener [
+
+献给亡灵神祇。
+（此碑属于）普布利乌斯·埃利乌斯·泰梅特斯（Publius Aelius Theimetes），普布利乌斯之子，属帕皮里亚部落，退伍军人，并曾任萨尔米泽杰图萨殖民地的双职长官（IIvir）。他享年 89 岁。
+（此碑也属于）埃利娅（Aelia）[……]，她享年 71 岁。
+（此碑也属于）普布利乌斯（？）[……]，第二十胜利军团（legio XX Victrix）的[士兵？……]。
+普布利乌斯·埃利乌斯·塞内基奥（Publius Aelius Senccio），（死者的）女婿，[立此碑]。
+
+
+---
 <a id="s15"></a>
 ### S15 · EDCS-04000963 · L. Fotidius Absens
 
