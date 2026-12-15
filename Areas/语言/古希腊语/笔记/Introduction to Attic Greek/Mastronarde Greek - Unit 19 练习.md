@@ -133,10 +133,15 @@ tags: [language/greek]
 	1. ἐβουλευσάμεθα 
 16. she will hear
 	1. ἀκούσεται
-17. to prevent (aor.)
-18. they participated in a lawsuit
-19. about to kill
+
+17. to prevent (aor.) 
+	1. κωλύσαι 
+18. they participated in a lawsuit 
+	1. ἐδίκασαν
+19. about to kill 
+	1. ἀποκτενεῖν 
 20. to choose (aor.)
+	1. ελαθ
 21. they died
 22. you (sing.) throw
 23. I shall hope
