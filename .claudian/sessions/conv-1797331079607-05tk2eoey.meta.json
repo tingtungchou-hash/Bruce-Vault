@@ -1,0 +1,25 @@
+{
+  "id": "conv-1797331079607-05tk2eoey",
+  "providerId": "claude",
+  "title": "Explain why this question is wrong",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797331079607,
+  "updatedAt": 1797331353112,
+  "lastResponseAt": 1797331353112,
+  "sessionId": "5cdd12fa-547e-49af-8c38-c02e98572d91",
+  "selectedModel": "haiku",
+  "providerState": {
+    "providerSessionId": "5cdd12fa-547e-49af-8c38-c02e98572d91"
+  },
+  "currentNote": "Areas/语言/古希腊语/笔记/Introduction to Attic Greek/Mastronarde Greek - Unit 19 练习.md",
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 185,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 42880,
+    "contextWindow": 200000,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 43065,
+    "percentage": 22
+  }
+}

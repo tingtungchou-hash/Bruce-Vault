@@ -122,7 +122,7 @@ tags: [language/greek]
 10. about to hope 
 	1. ἐλπιεῖν 
 11. she said 
-	1. ~~ἔλεξε~~ ***εῖπεν***
+	1. ~~ἔλεξε~~ ***εἶπεν***
 12. you (pl.) became
 	1. ἐγένεσθε 
 13. summon (aor., pl.) 
@@ -135,31 +135,49 @@ tags: [language/greek]
 	1. ἀκούσεται
 
 17. to prevent (aor.) 
-	1. κωλύσαι 
+	1. ~~κωλύσαι~~ ***κωλῦσαι*** 
 18. they participated in a lawsuit 
-	1. ἐδίκασαν
+	1. ἐδικάσαντο
 19. about to kill 
 	1. ἀποκτενεῖν 
 20. to choose (aor.)
-	1. ελαθ
-21. they died
-22. you (sing.) throw
-23. I shall hope
-24. we saw
-25. announce (aor., s.)
-26. to entrust (aor.)
-27. it was necessary
-28. we learned by inquiry
+	1. ἑλέσθαι
+21. they died 
+	1. ἀπέθανον
+22. you (sing.) throw 
+	1. βάλλεις 
+23. I shall hope 
+	1. ἐλπιῶ 
+24. we saw 
+	1. εἴδομεν 
+25. announce (aor., s.) 
+	1. ἄγγειλον
+26. to entrust (aor.) 
+	1. ~~ἐπίτρεψαι~~ ***ἐπιτρέψαι*** 
+27. it was necessary 
+	1. ~~ἔδεησε~~ ***ἔδει*** 或 ***ἐχρῆν*** 
+28. we learned by inquiry 
+	1. ἐπυθόμεθα
 29. I shall fall
-30. to hope (aor.)
-31. it was possible
-32. to praise (aor.)
-33. to ransom (aor.)
-34. you (sing.) went
-35. I shall excel
-36. we wrote
-37. learn (aor., pl.)
-38. deliberate (aor., s.)
+	1. ~~ἔπεσα~~ ***πεσοῦμαι***
+30. to hope (aor.) 
+	1. ἐλπίσαι 
+31. it was possible 
+	1. ἐξῆν
+32. to praise (aor.) 
+	1. ἐπαινέσαι 
+33. to ransom (aor.) 
+	1. ~~λυσάσθαι~~ ***λύσασθαι***
+34. you (sing.) went 
+	1. ~~ἤλθεσθε~~ ***ἦλθες***
+35. I shall excel 
+	1. ***διοίσω***
+36. we wrote 
+	1. ~~ἐγραψάμεθα~~ ***ἐγράψαμεν*** 
+37. learn (aor., pl.) 
+	1. ~~πυθάνασθε!~~ ***μάθετε*** 或 ***πύθεσθε***
+38. deliberate (aor., s.) 
+	1. ~~βούλευσον~~ ***βούλευσαι***
 
 ## III. Reading.
 
