@@ -17,8 +17,8 @@ tags:
 12.11 
 
 ## praeteritio/occultatio攻击性和分类
+经过上次的人工释读40句建立的rubric，让AI跑了一遍根据程式语言找的1700句是否为praeteritio/occultatio的判断，结果
+
 
 12.13
-## 
-我们可以看到，praeteritio
 
