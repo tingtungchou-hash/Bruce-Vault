@@ -158,11 +158,14 @@ tu vero, Caecili, quid potes? quo tempore aut qua in re non modo ceteris specime
 译：可你呢，凯基利乌斯，你能做什么？在哪个时刻、哪件事情上，你不只是给别人提供了某种样板，而且还亲自对你自己作过检验？你难道没有想到，承担一桩公诉是怎样的重任吗？——要把另一个人的一生完整地摊展开来，不仅置于法官们的心中，还要置于所有人的眼前和视野之中；要捍卫同盟者的安全、行省的利益、法律的威力和审判的尊严？
 
 # IX
-cognosce ex me, quoniam hoc primum tempus discendi nactus es, quam multa esse oporteat in eo qui alterum accuset; ex quibus si unum aliquod in te cognoveris, ego iam tibi ipse istuc quod expetis mea voluntate concedam. primum integritatem atque innocentiam singularem; nihil est enim quod minus ferendum sit quam rationem ab altero vitae reposcere eum qui non possit suae reddere.
+cognosce ex me, quoniam hoc primum tempus discendi nactus es, quam multa esse oporteat in eo qui alterum accuset; ex quibus si unum aliquod in te cognoveris, ego iam tibi ipse istuc quod expetis mea voluntate concedam. primum integritatem atque innocentiam singularem; nihil est enim quod minus ferendum sit quam rationem ab altero vitae reposcere eum qui non possit suae reddere. 
+
+既然你得到了这第一个学习的机会，那就从我这里学着认识：一个控告他人的人身上应当具备多少品质。其中若有任何一项你在自己身上找得到，我立刻心甘情愿地把你想得到的那个东西让给你。首先是端正和无可指摘的品性；因为再没有比这更难以容忍的事了：一个人无法交代自己的一生，却去要求别人交代他的一生。
+
 ## \[28]
 hic ego de te plura non dicam: unum illud credo omnis animum advertere, te adhuc a nullis nisi ab Siculis potuisse cognosci; Siculos hoc dicere, cum eidem sint irati cui tu te inimicum esse dicis, sese tamen te actore ad iudicium non adfuturos. quare negent ex me non audies: hos patere id suspicari quod necesse est. illi quidem, ut est hominum genus nimis acutum et suspiciosum, non te ex Sicilia litteras in Verrem deportare velle arbitrantur, sed, quod isdem litteris illius praetura et tua quaestura consignata sit, asportare te velle ex Sicilia litteras suspicantur. ^28
 
-译：既然你得到了这第一个学习的机会，那就从我这里学着认识：一个控告他人的人身上应当具备多少品质。其中若有任何一项你在自己身上找得到，我立刻心甘情愿地把你想得到的那个东西让给你。首先是端正和无可指摘的品性；因为再没有比这更难以容忍的事了：一个人无法交代自己的一生，却去要求别人交代他的一生。关于你，我不再多说；我只相信这一点人人都会注意到：迄今为止，除了西西里人，还没有任何人能够认识你；而西西里人说的是：他们虽然对同一个人怀着愤怒——正是你声称与之敌对的那一个——但若由你来控告，他们仍然不会出庭。所以他们是否否认，你不会从我这里听到；就让他们去猜疑那必然会被猜疑的事吧。他们这些人，本就是过于敏锐多疑的一类，他们认为你并非想把文书从西西里带出来控告维勒斯，而是怀疑你想把文书从西西里偷偷带走，因为同一批文书上既盖有他任总督的印，也盖有你任财务官的印。
+译：关于你，我不再多说；我只相信这一点人人都会注意到：迄今为止，除了西西里人，还没有任何人能够认识你；而西西里人说的是：他们虽然对同一个人怀着愤怒——正是你声称与之敌对的那一个——但若由你来控告，他们仍然不会出庭。所以他们是否否认，你不会从我这里听到；就让他们去猜疑那必然会被猜疑的事吧。他们这些人，本就是过于敏锐多疑的一类，他们认为你并非想把文书从西西里带出来控告维勒斯，而是怀疑你想把文书从西西里偷偷带走，因为同一批文书上既盖有他任总督的印，也盖有你任财务官的印。
 
 ## \[29]
 deinde accusatorem firmum verumque esse oportet. Eum ego si te putem cupere esse, facile intellego esse non posse. nec ea dico, quae si dicam tamen infirmare non possis, te, antequam de Sicilia decesseris, in gratiam redisse cum Verre; Potamonem, scribam et familiarem tuum, retentum esse a Verre in provincia, cum tu decederes; M. Caecilium, fratrem tuum, lectissimum atque ornatissimum adulescentem, non modo non adesse neque tecum tuas iniurias persequi, sed esse cum Verre et cum illo familiarissime atque amicissime vivere. sunt et haec et alia in te falsi accusatoris signa permulta, quibus ego nunc non utor: hoc dico, te, si maxime cupias, tamen verum accusatorem esse non posse. ^29
@@ -175,11 +178,14 @@ video enim permulta esse crimina quorum tibi societas cum Verre eius modi est ut
 译：因为我看到有许多罪行，你与维勒斯在这些罪行上的共同牵涉正是这样的性质，以致你在控告时不敢去触及它们。
 
 # X
-queritur Sicilia tota C. Verrem ab aratoribus, cum frumentum sibi in cellam imperavisset, et cum esset tritici modius HS II, pro frumento in modios singulos duodenos sestertios exegisse. Magnum crimen, ingens pecunia, furtum impudens, iniuria non ferenda! ego hoc uno crimine illum condemnem necesse est: tu,
+queritur Sicilia tota C. Verrem ab aratoribus, cum frumentum sibi in cellam imperavisset, et cum esset tritici modius HS II, pro frumento in modios singulos duodenos sestertios exegisse. Magnum crimen, ingens pecunia, furtum impudens, iniuria non ferenda! ego hoc uno crimine illum condemnem necesse est: tu, 
+
+整个西西里都在控诉：盖乌斯·维勒斯以入仓之名向耕农征粮时，在小麦每莫狄乌斯值二塞斯特斯的情况下，却按每一莫狄乌斯向他们索取十二塞斯特斯，以代替粮食。大罪，巨款，无耻的盗窃，不可容忍的侵害！单凭这一条罪状，我就必须判他有罪。
+
 ## \[31]
 Caecili, quid facies? utrum hoc tantum crimen praetermittes an obicies? si obicies, idne alteri crimini dabis quod eodem tempore in eadem provincia tu ipse fecisti? audebis ita accusare alterum ut quo minus tute condemnere recusare non possis? sin praetermittes, qualis erit tua ista accusatio, quae domestici periculi metu certissimi et maximi criminis non modo sponsionem, verum etiam mentionem ipsam pertimescat? ^31
 
-译：整个西西里都在控诉：盖乌斯·维勒斯以入仓之名向耕农征粮时，在小麦每莫狄乌斯值二塞斯特斯的情况下，却按每一莫狄乌斯向他们索取十二塞斯特斯，以代替粮食。大罪，巨款，无耻的盗窃，不可容忍的侵害！单凭这一条罪状，我就必须判他有罪。可你，凯基利乌斯，你要怎么办？你是要放过这么大的一条罪状，还是要提出指控？如果你提出指控，你岂不是要把你本人在同一时期、同一行省做过的同一件事，作为罪状加到另一个人头上？你竟敢这样去控告别人，以致当别人控告你时，你连拒绝被判罪都做不到？如果你放过它，那么你这场控告又算什么呢？——它因为害怕牵连到自身的危险，对一条最确凿、最重大的罪状，不仅不敢提出诉讼保证金，甚至连提都不敢提一下？
+译：可你，凯基利乌斯，你要怎么办？你是要放过这么大的一条罪状，还是要提出指控？如果你提出指控，你岂不是要把你本人在同一时期、同一行省做过的同一件事，作为罪状加到另一个人头上？你竟敢这样去控告别人，以致当别人控告你时，你连拒绝被判罪都做不到？如果你放过它，那么你这场控告又算什么呢？——它因为害怕牵连到自身的危险，对一条最确凿、最重大的罪状，不仅不敢提出诉讼保证金，甚至连提都不敢提一下？
 
 ## \[32]
 emptum est ex senatus consulto frumentum ab Siculis praetore Verre, pro quo frumento pecunia omnis soluta non est. grave est hoc crimen in Verrem, grave me agente, te accusante nullum; eras enim tu quaestor, pecuniam publicam tu tractabas, ex qua, etiamsi cuperet praetor, tamen ne qua deductio fieret magna ex parte tua potestas erat. huius quoque igitur criminis te accusante mentio nulla fiet: silebitur toto iudicio de maximis et notissimis illius furtis et iniuriis. mihi crede, Caecili, non potest in accusando socios vere defendere is qui cum reo criminum societate coniunctus est. ^32
