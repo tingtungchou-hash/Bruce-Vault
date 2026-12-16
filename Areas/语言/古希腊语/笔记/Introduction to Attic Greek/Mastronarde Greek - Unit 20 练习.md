@@ -105,11 +105,13 @@ tags: [language/greek]
 	1. we hope that this slave will report the new of victory.  
 
 7. ἄλλους στρατιώτας πρὸς ἄλλα μέρη τῶν τειχῶν ἦγον. 
-	1. 
+	1. I led other soldiers to other parts of the wall. 
 
-8. ἀπάγαγετε τὸν ἄδικον τόνδε· οὐ γάρ φησι τοῖς νόμοις πείσεσθαι, οὐδὲ τὸν δῆμον τοῖς χρήμασιν ὠφελήσειν.
+8. ἀπάγαγετε τὸν ἄδικον τόνδε· οὐ γάρ φησι τοῖς νόμοις πείσεσθαι, οὐδὲ τὸν δῆμον τοῖς χρήμασιν ὠφελήσειν. 
+	1. lead away this unjust, bucause he neither not says he will obey laws, nor does say that he will help the people with money.  
 
-9. ὁ Ἰσαῖος τῶν ἄλλων ῥητόρων διεφέρε τὴν ἀρετήν· οὔτε γὰρ τῶν αὐτῶν ἐπεθύμει, οὔτε τὴν αὐτὴν γνώμην εἶχε περὶ τῶν πόνων οὓς δεῖ φέρειν τὸν ἀγαθὸν πολίτην.
+9. ὁ Ἰσαῖος τῶν ἄλλων ῥητόρων διεφέρε τὴν ἀρετήν· οὔτε γὰρ τῶν αὐτῶν ἐπεθύμει, οὔτε τὴν αὐτὴν γνώμην εἶχε περὶ τῶν πόνων οὓς δεῖ φέρειν τὸν ἀγαθὸν πολίτην. 
+	1. Isaios was different from other rhetors in terms of excellence,   
 
 10. ἐκεῖνος τοὺς κακοὺς ἡγεῖτο ἐν τῷ πολέμῳ ὀλιγάκις πίπτειν.
 

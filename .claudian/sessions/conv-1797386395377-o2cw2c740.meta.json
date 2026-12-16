@@ -4,8 +4,8 @@
   "title": "Explain Greek accent placement on ypsilon",
   "titleGenerationStatus": "success",
   "createdAt": 1797386395377,
-  "updatedAt": 1797391939605,
-  "lastResponseAt": 1797391939605,
+  "updatedAt": 1797397351376,
+  "lastResponseAt": 1797397351376,
   "sessionId": "aa15f261-b974-46be-8272-c9b545ca0178",
   "selectedModel": "haiku",
   "providerState": {
@@ -14,12 +14,12 @@
   "currentNote": "Areas/语言/古希腊语/笔记/Introduction to Attic Greek/Mastronarde Greek - Unit 19 练习.md",
   "usage": {
     "model": "haiku",
-    "inputTokens": 306,
+    "inputTokens": 244,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 68736,
+    "cacheReadInputTokens": 78080,
     "contextWindow": 200000,
     "contextWindowIsAuthoritative": true,
-    "contextTokens": 69042,
-    "percentage": 35
+    "contextTokens": 78324,
+    "percentage": 39
   }
 }
