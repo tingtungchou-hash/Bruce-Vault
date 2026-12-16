@@ -4,8 +4,8 @@
   "title": "Explain why this question is wrong",
   "titleGenerationStatus": "success",
   "createdAt": 1797331079607,
-  "updatedAt": 1797333512315,
-  "lastResponseAt": 1797333512315,
+  "updatedAt": 1797346420559,
+  "lastResponseAt": 1797346420559,
   "sessionId": "5cdd12fa-547e-49af-8c38-c02e98572d91",
   "selectedModel": "haiku",
   "providerState": {
@@ -14,12 +14,12 @@
   "currentNote": "Areas/语言/古希腊语/笔记/Introduction to Attic Greek/Mastronarde Greek - Unit 19 练习.md",
   "usage": {
     "model": "haiku",
-    "inputTokens": 495,
+    "inputTokens": 237,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 43264,
+    "cacheReadInputTokens": 46848,
     "contextWindow": 200000,
     "contextWindowIsAuthoritative": true,
-    "contextTokens": 43759,
-    "percentage": 22
+    "contextTokens": 47085,
+    "percentage": 24
   }
 }
