@@ -87,19 +87,25 @@ tags: [language/greek]
 ## III. Reading.
 
 1. Εὐφίλητος, ὃς δίκην φόνου [“murder”] ἔφευγε, τάδ’ εἶπε τοῖς δικασταῖς· “ἐξ ἀρχῆς λέξω τὰ πράγματα καὶ οὐκ ἀποκρύψομαι [ἀπο + κρύπτω: “conceal (for my own interests)”].” οὕτω γὰρ ἡγεῖτο πείσειν τοὺς πολίτας μὴ ἀποκτεῖναι ἑαυτόν [“him(self),” acc.], ἀλλὰ λῦσαι τῆς αἰτίας [“release from the charge”]. 
-	1. Euphiletos, who fled the murder successfully, 
+	1. Euphiletos, who fled the murder successfully, said these to the judges, "I will speak from the beginning the deed and will not conceal for my own interests." because in this way he guides to persuade the citizens not to kill himself, but to release himself from the charge.  
 
-2. πῶς οὐ θεῶν τις τὴν τούτου γνώμην ἔβλαψεν, ὃς ἔλεγε μὲν ἀνόσια περὶ τοῦ θ’ ἡλίου τῶν τ’ ἀνέμων καὶ τῶν ἄλλων μετεώρων [“celestial phenomena”], ἐποίει δὲ πλεῖστα κακὰ τὰ ἱερὰ τὰ τῶν Ἑλλήνων;
+2. πῶς οὐ θεῶν τις τὴν τούτου γνώμην ἔβλαψεν, ὃς ἔλεγε μὲν ἀνόσια περὶ τοῦ θ’ ἡλίου τῶν τ’ ἀνέμων καὶ τῶν ἄλλων μετεώρων [“celestial phenomena”], ἐποίει δὲ πλεῖστα κακὰ τὰ ἱερὰ τὰ τῶν Ἑλλήνων; 
+	1. how come does one of the gods not strike the faculty of judgement of one who said the impious about both the Sun and the winds and other celestial phenomina, and did many bad things to the shrine of the greeks? 
 
-3. “καὶ οὔποτ’ ἐρεῖ οὐδείς [“no one,” nom. sing.], ὦ ἄνδρες στρατιῶται, ὡς [“that”] Ἕλληνας ἤγαγον εἰς τοὺς βαρβάρους καὶ ἔπειτα ἔλιπον μὲν τοὺς Ἕλληνας, τὴν δὲ τῶν βαρβάρων φιλίαν εἱλόμην. ἀλλ’ ἐπεὶ ἐμοὶ [“me,” dat.] οὐκ ἐθέλετε πείθεσθαι, πείσομαι ὑμῖν [“you,” dat. pl.].” ταῦτ’ εἶπεν ὁ Κλέαρχος. ἐνόμιζε γὰρ τοὺς στρατιώτας ἑαυτῷ [“him(self),” dat.] εἶναι καὶ πατρίδα καὶ φίλους καὶ συμμάχους. οἱ δὲ στρατιῶται οἵ τ’ ἐκείνου καὶ οἱ ἄλλοι ταῦτ’ ἐπῄνεσαν.
+3. “καὶ οὔποτ’ ἐρεῖ οὐδείς [“no one,” nom. sing.], ὦ ἄνδρες στρατιῶται, ὡς [“that”] Ἕλληνας ἤγαγον εἰς τοὺς βαρβάρους καὶ ἔπειτα ἔλιπον μὲν τοὺς Ἕλληνας, τὴν δὲ τῶν βαρβάρων φιλίαν εἱλόμην. ἀλλ’ ἐπεὶ ἐμοὶ [“me,” dat.] οὐκ ἐθέλετε πείθεσθαι, πείσομαι ὑμῖν [“you,” dat. pl.].” ταῦτ’ εἶπεν ὁ Κλέαρχος. ἐνόμιζε γὰρ τοὺς στρατιώτας ἑαυτῷ [“him(self),” dat.] εἶναι καὶ πατρίδα καὶ φίλους καὶ συμμάχους. οἱ δὲ στρατιῶται οἵ τ’ ἐκείνου καὶ οἱ ἄλλοι ταῦτ’ ἐπῄνεσαν. 
+	1. and never will nobody say, o soldiering people, that I had lead the greeks into the barbarians and then left the greeks, while I chose the friendship of barbarians. but then you do not wish to obey me, I will obey you." Klearchos said these. becuase he thought that these soldiers to himself are both fatherland and friends and comrades. both soldiers of his and the others praised this. 
 
-4. ὁ γέρων τοὺς κλῶπας ἔφη μέλλειν τὰ χρήματα ἀπάξειν, ἀλλὰ τὸν φύλακα κωλῦσαι.
+4. ὁ γέρων τοὺς κλῶπας ἔφη μέλλειν τὰ χρήματα ἀπάξειν, ἀλλὰ τὸν φύλακα κωλῦσαι. 
+	1. the old man said that the thieves are about to get the money away (with them), but the guard stops them. 
 
-5. τοὺς θεοὺς οἴῃ ὠφελήσειν τοὺς δικαίους ἐν τῷ πολέμῳ;
+5. τοὺς θεοὺς οἴῃ ὠφελήσειν τοὺς δικαίους ἐν τῷ πολέμῳ; 
+	1. the gods think the just men will help in the war.  
 
-6. τοῦτον τὸν δοῦλον νίκην ἀγγελεῖν ἐλπίζομεν.
+6. τοῦτον τὸν δοῦλον νίκην ἀγγελεῖν ἐλπίζομεν. 
+	1. we hope that this slave will report the new of victory.  
 
-7. ἄλλους στρατιώτας πρὸς ἄλλα μέρη τῶν τειχῶν ἦγον.
+7. ἄλλους στρατιώτας πρὸς ἄλλα μέρη τῶν τειχῶν ἦγον. 
+	1. 
 
 8. ἀπάγαγετε τὸν ἄδικον τόνδε· οὐ γάρ φησι τοῖς νόμοις πείσεσθαι, οὐδὲ τὸν δῆμον τοῖς χρήμασιν ὠφελήσειν.
 
