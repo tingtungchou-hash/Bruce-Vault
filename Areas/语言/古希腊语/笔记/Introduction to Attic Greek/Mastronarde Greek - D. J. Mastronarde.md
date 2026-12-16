@@ -28,6 +28,7 @@ status: seedling
 | 17   |                                     | [[Mastronarde Greek - Unit 17 练习]] |                                                                  |
 | 18   |                                     | [[Mastronarde Greek - Unit 18 练习]] |                                                                  |
 | 19   |                                     | [[Mastronarde Greek - Unit 19 练习]] |                                                                  |
+| 20   |                                     | [[Mastronarde Greek - Unit 20 练习]] |                                                                  |
 # 专题整理
 - [[Mastronarde介词搭配]] 
 - [[第三变格法.canvas]]
